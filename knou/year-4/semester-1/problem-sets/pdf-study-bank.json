@@ -1,0 +1,2417 @@
+[
+  {
+    "course": "business-strategy",
+    "lecture": 1,
+    "title": "경영전략의 개념 1",
+    "pages": [
+      5,
+      6
+    ],
+    "stem": "전사 차원에서 향후 5년간 사업구조를 재편하는 결정이 전략적인 이유는?",
+    "choices": [
+      "장기적·전체적·구조적 변화를 다루기 때문이다.",
+      "항상 상대방의 손실만큼 이익을 얻기 때문이다.",
+      "개별 작업자의 동작만 조정하기 때문이다.",
+      "하루의 생산 순서만 바꾸기 때문이다."
+    ],
+    "answer": 1,
+    "explain": "전략은 장기·전체·구조적 변화를 다룬다. 단기적이고 부분적인 실행 조정은 전술에 가깝다. 협상처럼 양쪽의 이익이 함께 커지는 상황에도 전략이 사용된다.",
+    "statement": "전략이 사용되는 모든 상황은 한쪽의 이득이 다른 쪽의 손실인 제로섬 게임이다.",
+    "truth": false,
+    "oxexplain": "강의는 바둑을 제로섬, 협상을 포지티브섬 게임으로 구분한다. 전략은 게임의 구조가 달라도 사용된다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_01강_강의록.pdf",
+    "pdf_page_count": 43
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 2,
+    "title": "경영전략의 개념 2",
+    "pages": [
+      5,
+      6
+    ],
+    "stem": "비전·미션을 정한 뒤 목표와 환경분석을 거쳐 전략을 선택하는 과정에 해당하는 접근은?",
+    "choices": [
+      "부상하는 전략만을 인정하는 상향식 접근",
+      "전략 실행 없이 목표만 기록하는 접근",
+      "하향식 접근",
+      "환경분석을 전략 선택 이후에만 하는 접근"
+    ],
+    "answer": 3,
+    "explain": "강의의 대표적인 하향식 과정은 비전·미션, 목표, 외부·내부 환경분석, 대안 수립·선택, 실행·피드백 순서다.",
+    "statement": "하향식 전략경영 과정에서도 실행 후 피드백이 포함된다.",
+    "truth": true,
+    "oxexplain": "전략을 선택하는 것으로 과정이 끝나지 않는다. 실행 결과를 확인하고 피드백하는 단계까지 포함한다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_02강_강의록.pdf",
+    "pdf_page_count": 44
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 3,
+    "title": "외부 환경 중심의 경쟁력 분석",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "포터의 산업조직론적 관점에서 기업 성과를 설명할 때 가장 직접적으로 살필 것은?",
+    "choices": [
+      "기업이 속한 산업의 경쟁구조",
+      "기업 내부 문서의 글꼴",
+      "기업자원을 제외한 모든 요인을 무시하는 방식",
+      "한 직원의 개인적 취미"
+    ],
+    "answer": 1,
+    "explain": "산업조직론은 기업 수, 기업 간 유사성, 진입의 어려움 등 산업구조가 이익에 미치는 영향을 강조한다.",
+    "statement": "포터 이후의 경쟁력 분석은 개별 기업 내부의 생산성만을 연구하고 산업 차원의 지표는 배제한다.",
+    "truth": false,
+    "oxexplain": "강의는 포터 이후 분석이 산업 차원의 경제적 지표와 연결되는 거시적 도구를 갖추었다고 설명한다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_03강_강의록.pdf",
+    "pdf_page_count": 44
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 4,
+    "title": "기업 자원 중심의 경쟁력 분석 1",
+    "pages": [
+      5,
+      6,
+      14,
+      15
+    ],
+    "stem": "자원기반이론에서 기업 간 경쟁력 차이가 지속되는 조건으로 적절한 것은?",
+    "choices": [
+      "자원의 이질성과 그 차이가 쉽게 사라지지 않는 비유동성",
+      "모든 기업이 같은 자원을 즉시 같은 가격에 확보함",
+      "산업 안의 기업들이 모든 역량을 완전히 공유함",
+      "우수한 자원의 공급이 수요에 따라 즉시 무한히 늘어남"
+    ],
+    "answer": 1,
+    "explain": "자원상이성은 자원 품질의 차이, 자원비유동성은 그 차이의 지속과 연결된다. 자원이 같아지거나 자유롭게 복제·이동하면 지속적 우위는 어려워진다.",
+    "statement": "자원기반이론은 경쟁우위의 근원을 기업 수준의 자원에서 찾는다.",
+    "truth": true,
+    "oxexplain": "외부 산업구조에 집중하는 관점과 달리 기업의 자원과 역량을 분석의 중심에 둔다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_04강_강의록.pdf",
+    "pdf_page_count": 45
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 5,
+    "title": "기업 자원 중심의 경쟁력 분석 2",
+    "pages": [
+      4,
+      5
+    ],
+    "stem": "산업조직론과 자원기반이론이 특히 강조하는 장벽의 연결로 적절한 것은?",
+    "choices": [
+      "산업조직론—모방장벽만, 자원기반이론—진입장벽만",
+      "두 이론 모두 장벽을 무시함",
+      "산업조직론—문서화 장벽, 자원기반이론—통신 장벽",
+      "산업조직론—진입·이동장벽, 자원기반이론—모방장벽"
+    ],
+    "answer": 4,
+    "explain": "강의는 산업조직론의 진입·이동장벽과 자원기반이론의 모방장벽을 구분한다. 귀중하고 희소한 자원을 경쟁자가 쉽게 모방하는지도 살펴야 한다.",
+    "statement": "가치와 희소성을 확인했다면 모방불가능성은 추가로 분석할 필요가 없다.",
+    "truth": false,
+    "oxexplain": "가치와 희소성 다음에 모방불가능성을 분석한다. 경쟁자가 쉽게 따라 하면 우위의 지속성이 약해진다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_05강_강의록.pdf",
+    "pdf_page_count": 42
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 6,
+    "title": "전략이론과 개념들 1",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "비즈니스 모델 캔버스의 중심에서 고객에게 제공하는 가치를 나타내는 요소는?",
+    "choices": [
+      "시장점유율 순위",
+      "재고자산 회전율",
+      "가치제안",
+      "감가상각률"
+    ],
+    "answer": 3,
+    "explain": "비즈니스 모델 캔버스는 9개 활동의 연결을 통해 이익 창출 방식을 분석하며 중앙에 가치제안을 둔다.",
+    "statement": "유사한 제품이나 서비스를 제공하는 기업은 가치제안도 반드시 동일하다.",
+    "truth": false,
+    "oxexplain": "강의는 유사한 서비스라도 차별화된 가치를 제안할 수 있다고 설명한다. 온라인 대학의 이동 편의성·학습 유연성 등이 그 사례다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_06강_강의록.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 7,
+    "title": "전략이론과 개념들 2",
+    "pages": [
+      5,
+      6
+    ],
+    "stem": "문서만 읽기보다 숙련자와 함께 직접 수행해야 잘 전달되는 수영 기술은 어떤 지식의 예인가?",
+    "choices": [
+      "형식지",
+      "가격정보만으로 완전히 전달되는 지식",
+      "어떤 조직에서도 이전 비용이 없는 지식",
+      "암묵지"
+    ],
+    "answer": 4,
+    "explain": "암묵지는 직접 경험을 통한 전달이 효과적이다. 형식지는 문서나 언어로 표현하여 전달하기 쉽다.",
+    "statement": "기업자원으로서의 지식은 모든 조직에 비용 없이 동일한 효율로 이전된다.",
+    "truth": false,
+    "oxexplain": "강의는 기업 지식의 복제·이전 비용과 효율성이 조직마다 다르다고 설명한다. 공공재적 정보의 관점과 구분해야 한다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_07강_강의록.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 8,
+    "title": "전략 모형 실습",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "강의의 유니클로 합작 사례에서 일본 측이 다수지분을 원했던 이유로 적절한 것은?",
+    "choices": [
+      "기술과 지식을 전혀 보유하지 않았기 때문",
+      "백화점 입점을 포기하기 위해",
+      "합작기업에서는 지분이 통제와 무관하기 때문",
+      "상품기획에 대한 통제권 확보"
+    ],
+    "answer": 4,
+    "explain": "강의는 일본 측의 기술·지식과 상품기획 전권 필요를 설명한다. 지분과 경영권의 협상은 자원 기여와 통제권의 관계를 보여 준다.",
+    "statement": "강의 사례에서 한국유니클로는 일본 측과 롯데가 함께 출자한 합작기업이다.",
+    "truth": true,
+    "oxexplain": "사례는 패스트리테일링 51%, 롯데 49%의 합작 설립을 다룬다. 현재 지분을 새로 조사한 내용이 아니라 강의 사례에 대한 설명이다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_08강_강의록.pdf",
+    "pdf_page_count": 45
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 9,
+    "title": "본원적 전략",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "시장 전체가 아니라 좁은 고객집단을 겨냥하는 것을 기준으로 추가되는 본원적 전략은?",
+    "choices": [
+      "무관련 다각화",
+      "기업 전체의 청산",
+      "집중화 전략",
+      "수직적 통합"
+    ],
+    "answer": 3,
+    "explain": "집중화는 경쟁하는 시장의 범위가 좁다는 특징을 갖는다. 저비용이나 차별화와 결합하여 설명할 수 있다.",
+    "statement": "집중화 전략에서 시장 범위는 고려할 필요가 없다.",
+    "truth": false,
+    "oxexplain": "집중화는 협소한 시장이라는 범위 선택을 전제로 한다. 비용이나 차별화의 원천과 시장 범위를 구분해야 한다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_09강_강의록.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 10,
+    "title": "기업이론 1",
+    "pages": [
+      4,
+      5
+    ],
+    "stem": "거래를 외부에 맡길지 기업 내부에서 수행할지 결정하는 질문은 무엇에 관한 것인가?",
+    "choices": [
+      "개인의 소비효용만의 변화",
+      "기업의 경계와 make-or-buy 결정",
+      "주식의 액면가 표시",
+      "광고 문구의 길이"
+    ],
+    "answer": 2,
+    "explain": "기업이론은 기업이 왜 존재하고 어떤 활동을 내부에서 수행하는지를 설명한다. 자체생산과 아웃소싱 선택은 기업 경계의 문제다.",
+    "statement": "기업이론의 기업 존재 이유와 자체생산·아웃소싱 문제는 서로 연결된다.",
+    "truth": true,
+    "oxexplain": "연구대상을 개인에 두면 기업과 개인 거래의 비교가 되고, 기업에 두면 자체생산과 아웃소싱 비교가 된다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_10강_강의록.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 11,
+    "title": "기업이론 2",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "특정 자산을 약정한 가격에 구입할 수 있으나 구입 의무는 지지 않는 권리는?",
+    "choices": [
+      "풋옵션",
+      "반드시 이행해야 하는 매입 의무",
+      "이미 완료된 현물 매매",
+      "콜옵션"
+    ],
+    "answer": 4,
+    "explain": "콜옵션은 구입할 권리, 풋옵션은 판매할 권리다. 옵션에는 행사하지 않을 권리도 포함된다. 이 문제는 강의 개념 확인용이다.",
+    "statement": "옵션 보유자는 시장 상황과 무관하게 언제나 권리를 행사해야 한다.",
+    "truth": false,
+    "oxexplain": "강의는 행사하지 않을 권리도 옵션에 포함된다고 명시한다. 권리와 의무를 혼동하지 않는다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_11강_강의록.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 12,
+    "title": "전략적 제휴",
+    "pages": [
+      4,
+      5
+    ],
+    "stem": "서로 독립된 기업이 공동 연구개발을 하면서 일부 통제만 공유한다면 어떤 거래에 가장 가까운가?",
+    "choices": [
+      "거래가 존재하지 않는 상태",
+      "관계가 전혀 없는 일회성 거래만",
+      "상대방을 완전히 지배하는 위계적 거래만",
+      "중간적 거래인 전략적 제휴"
+    ],
+    "answer": 4,
+    "explain": "중간적 거래는 시장과 위계 사이에 위치한다. 공동 연구개발·라이선싱·프랜차이징 등 다양한 제휴가 포함된다.",
+    "statement": "전략적 제휴는 반드시 상대 기업을 100% 인수해야 성립한다.",
+    "truth": false,
+    "oxexplain": "제휴는 완전한 통합 없이도 가능하다. 강의는 상대방에 대한 통제가 0% 초과 100% 미만인 중간 영역으로 설명한다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_12강_강의록.pdf",
+    "pdf_page_count": 43
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 13,
+    "title": "다각화 전략",
+    "pages": [
+      4
+    ],
+    "stem": "완제품 제조기업이 핵심 원재료 공급업체를 인수하는 것은?",
+    "choices": [
+      "전방통합",
+      "시장거래의 완전한 유지",
+      "후방통합",
+      "기존 사업과 무관한 수평적 다각화만"
+    ],
+    "answer": 3,
+    "explain": "공급자 방향은 후방통합, 구매자 방향은 전방통합이다. 어느 방향으로 활동 범위를 확장하는지 먼저 판단한다.",
+    "statement": "제조기업이 구매자 방향으로 통합하는 것은 전방통합이다.",
+    "truth": true,
+    "oxexplain": "공급자와 구매자의 방향을 반대로 기억하지 않는 것이 핵심이다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_13강_강의록.pdf",
+    "pdf_page_count": 45
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 14,
+    "title": "성장의 유형과 전략 실행",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "강의에서 위계적 거버넌스를 선호한다는 말의 의미로 적절한 것은?",
+    "choices": [
+      "거래 상대방에 대한 높은 통제권을 선호한다.",
+      "기업을 반드시 해산하려 한다.",
+      "통제권을 전혀 갖지 않으려 한다.",
+      "항상 시장의 일회성 거래만 선택한다."
+    ],
+    "answer": 1,
+    "explain": "거버넌스는 거래 관계에 대한 통제를 설명하는 용어다. 기업인수·합병은 위계적 거래의 대표적인 예다.",
+    "statement": "특정 사업에 대한 통제권을 확보하는 유일한 수단은 다른 기업의 인수다.",
+    "truth": false,
+    "oxexplain": "강의는 창업, 자회사 설립, 사업 전환처럼 독자적 행동으로 통제를 확보하는 방식도 설명한다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_14강_강의록.pdf",
+    "pdf_page_count": 43
+  },
+  {
+    "course": "business-strategy",
+    "lecture": 15,
+    "title": "문화예술경영과 모방불가능성 실습",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "제조기업이 제품 디자인에 예술적 요소를 반영하는 것은 문화예술경영의 어느 측면에 가까운가?",
+    "choices": [
+      "반드시 비영리기관만 수행하는 활동",
+      "문화예술과 무관한 회계처리",
+      "문화예술기관의 경영만",
+      "문화예술을 활용하는 경영"
+    ],
+    "answer": 4,
+    "explain": "강의는 문화예술기관 자체를 경영하는 것과 일반 기업이 문화예술을 활용하는 것을 구분한다. 제품 디자인과 공연 홍보는 후자에 해당한다.",
+    "statement": "전시기획기업을 효과적으로 운영하는 것도 문화예술경영에 포함된다.",
+    "truth": true,
+    "oxexplain": "문화예술기관의 경영 역시 문화예술경영의 한 축이다. 문화예술 활용 경영만을 뜻하는 것은 아니다.",
+    "pdf": "year-4/semester-1/business-strategy/materials/경영전략론_15강_강의록.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 1,
+    "title": "클라우드 컴퓨팅의 이해",
+    "pages": [
+      7,
+      9
+    ],
+    "stem": "이벤트 기간에 필요한 서버 자원을 늘렸다가 종료 후 줄이는 특성은?",
+    "choices": [
+      "수요와 무관하게 같은 장비를 계속 유지하는 성질",
+      "서버의 영구 고정 배치",
+      "고객이 데이터센터 건물을 직접 소유하는 성질",
+      "확장성과 유연성"
+    ],
+    "answer": 4,
+    "explain": "클라우드는 사용량과 서비스 요구에 따라 IT 리소스를 확대·축소할 수 있다. 장비를 항상 직접 보유해야 하는 방식과 구분된다.",
+    "statement": "클라우드의 핵심은 공급자가 정한 고정 자원량을 사용자가 수요와 무관하게 계속 사용하는 것이다.",
+    "truth": false,
+    "oxexplain": "강의는 공급 중심이 아니라 수요에 따라 자원을 충족시키는 방식을 강조한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_01강_강의록.pdf",
+    "pdf_page_count": 21
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 2,
+    "title": "온프레미스와 클라우드 컴퓨팅",
+    "pages": [
+      4,
+      7,
+      8
+    ],
+    "stem": "조직이 자체 서버실에서 하드웨어와 소프트웨어 설비를 보유·운영하는 방식은?",
+    "choices": [
+      "자체 인프라가 없는 퍼블릭 클라우드 이용만",
+      "모든 설비 관리가 자동으로 외부에 이전되는 방식",
+      "완성된 SaaS만 사용하는 방식",
+      "온프레미스"
+    ],
+    "answer": 4,
+    "explain": "온프레미스는 조직이 데이터센터 설비를 직접 보유·운용한다. 설계·조달·구축·운영에 필요한 비용과 인력을 함께 고려해야 한다.",
+    "statement": "온프레미스의 비용에는 서버 구입비뿐 아니라 전력·공조·유지보수·운영 인건비도 포함된다.",
+    "truth": true,
+    "oxexplain": "초기 장비 가격만 비교하면 지속 운영에 필요한 부대비용을 놓치게 된다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_02강_강의록.pdf",
+    "pdf_page_count": 28
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 3,
+    "title": "클라우드 컴퓨팅의 도입효과",
+    "pages": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "stem": "수요가 증가하거나 감소할 때 자원을 동적으로 할당하는 클라우드의 장점은?",
+    "choices": [
+      "단일 장비 고정성",
+      "데이터의 무조건적인 공개성",
+      "사용량과 관계없는 용량 동결",
+      "탄력성"
+    ],
+    "answer": 4,
+    "explain": "탄력성은 수요 변화에 맞춰 자원을 조절하는 성질이다. 신속성은 환경을 빠르게 구성하는 능력과 연결된다.",
+    "statement": "클라우드에서 가용성이 높다는 것은 자원에 안정적으로 접근할 수 있는 시간이 길다는 의미다.",
+    "truth": true,
+    "oxexplain": "강의는 가용성을 자원에 중단 없이 안정적으로 접근할 수 있는 정도로 설명한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_03강_강의록.pdf",
+    "pdf_page_count": 19
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 4,
+    "title": "클라우드 컴퓨팅의 단점과 적용 사례",
+    "pages": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "stem": "독자 API와 데이터 형식 때문에 다른 CSP로 이전하기 어려워진 상태는?",
+    "choices": [
+      "리소스 풀링",
+      "서비스의 완전한 이식성",
+      "벤더 락인",
+      "무조건적인 비용 절감"
+    ],
+    "answer": 3,
+    "explain": "특정 CSP에 최적화할수록 재설계와 이전 비용이 커질 수 있다. 도입 단계부터 이식성과 종료 전략을 검토해야 한다.",
+    "statement": "클라우드로 이전하면 사용자에게 남는 데이터 보안 책임은 전혀 없다.",
+    "truth": false,
+    "oxexplain": "강의는 데이터 보안의 공유책임을 설명한다. 서비스 모델에 따라 분담은 달라지며 사용자의 설정과 데이터 관리 책임을 확인해야 한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_04강_강의록.pdf",
+    "pdf_page_count": 17
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 5,
+    "title": "클라우드 컴퓨팅의 특징",
+    "pages": [
+      5,
+      8,
+      9
+    ],
+    "stem": "CSP 담당자와 일일이 협의하지 않고 관리 포털에서 필요한 자원을 요청하는 특성은?",
+    "choices": [
+      "수동 발주에 의한 장기 조달",
+      "온디맨드 셀프서비스",
+      "자원 사용량의 측정 불가",
+      "전용 장비의 영구 독점"
+    ],
+    "answer": 2,
+    "explain": "사용자가 필요한 시점에 자원을 직접 요청·구성하는 것이 온디맨드 셀프서비스다.",
+    "statement": "멀티테넌시에서는 여러 테넌트가 물리 인프라를 공유하더라도 각 사용 영역을 논리적으로 분리할 수 있다.",
+    "truth": true,
+    "oxexplain": "공유한다는 것과 데이터·접근권한까지 모두 같다는 것은 다르다. 리소스 풀링과 논리적 격리를 함께 이해해야 한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_05강_강의록.pdf",
+    "pdf_page_count": 14
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 6,
+    "title": "클라우드 이용 모델",
+    "pages": [
+      7,
+      9
+    ],
+    "stem": "개발자가 OS와 런타임 관리는 공급자에게 맡기고 자신의 애플리케이션과 데이터를 관리하려 한다. 가장 가까운 모델은?",
+    "choices": [
+      "SaaS만",
+      "PaaS",
+      "자체 데이터센터 구축만",
+      "물리 하드웨어를 직접 구매하는 방식만"
+    ],
+    "answer": 2,
+    "explain": "PaaS는 개발·배포·실행 플랫폼을 제공한다. 사용자는 자신이 개발한 앱과 데이터를 관리하며 하부 플랫폼 제약을 고려한다.",
+    "statement": "SaaS는 네트워크를 통해 완성된 애플리케이션을 제공하는 모델이다.",
+    "truth": true,
+    "oxexplain": "SaaS에서는 서버·운영체제 등 하부 시스템에 대한 사용자 제어 범위가 제한된다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_06강_강의록.pdf",
+    "pdf_page_count": 25
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 7,
+    "title": "서버 가상화",
+    "pages": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "stem": "하나의 물리 서버에서 서로 다른 OS를 가진 VM들이 동작할 때 하드웨어 접근을 중재하는 것은?",
+    "choices": [
+      "도메인 이름 문자열 자체",
+      "각 VM이 독점 소유한 별도의 물리 서버",
+      "웹페이지의 글꼴 설정",
+      "하이퍼바이저"
+    ],
+    "answer": 4,
+    "explain": "하이퍼바이저는 물리 리소스를 추상화하고 여러 VM의 접근을 중재한다. VM은 독립된 컴퓨터처럼 보이는 논리적 실행 환경이다.",
+    "statement": "가상화의 격리는 한 실행 환경의 장애나 보안 문제가 다른 환경으로 퍼지는 것을 제한하는 역할이다.",
+    "truth": true,
+    "oxexplain": "파티셔닝·캡슐화·격리·하드웨어 독립화의 역할을 구분한다. 격리를 모든 종류의 공격을 절대 막는다는 의미로 확대하지 않는다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_07강_강의록.pdf",
+    "pdf_page_count": 22
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 8,
+    "title": "네트워크 가상화",
+    "pages": [
+      13,
+      14
+    ],
+    "stem": "패킷을 전달하는 기능과 경로·정책을 결정하는 기능을 분리해 네트워크를 소프트웨어로 제어하는 기술은?",
+    "choices": [
+      "파일 압축",
+      "SDN",
+      "NAS",
+      "RAID 1"
+    ],
+    "answer": 2,
+    "explain": "SDN은 데이터 플레인과 컨트롤 플레인을 분리하고 제어를 논리적으로 집중한다. NFV는 장비의 기능을 소프트웨어로 구현하는 데 초점이 있다.",
+    "statement": "NFV는 방화벽이나 로드 밸런서 같은 네트워크 기능을 서버에서 실행하는 소프트웨어로 구현할 수 있다.",
+    "truth": true,
+    "oxexplain": "NFV의 핵심은 전용 장비 기능의 소프트웨어화이며, SDN의 핵심인 제어·전달 분리와 구별한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_08강_강의록.pdf",
+    "pdf_page_count": 17
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 9,
+    "title": "스토리지 가상화",
+    "pages": [
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "stem": "여러 서버가 일반 네트워크를 통해 파일 단위로 저장공간을 공유하려 한다. 가장 가까운 것은?",
+    "choices": [
+      "블록 접근을 제공하는 SAN만",
+      "CPU 하이퍼스레딩",
+      "RAID 0이라는 네트워크 프로토콜",
+      "NAS"
+    ],
+    "answer": 4,
+    "explain": "NAS는 네트워크를 통한 파일 단위 공유에 적합하다. SAN은 전용 스토리지 네트워크를 통한 고속 블록 접근과 연결된다.",
+    "statement": "RAID 0은 미러링을 통해 디스크 장애 복구용 사본을 저장한다.",
+    "truth": false,
+    "oxexplain": "강의에서 RAID 0은 스트라이핑, RAID 1은 미러링이다. RAID 0 자체는 중복 사본을 제공하지 않는다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_09강_강의록.pdf",
+    "pdf_page_count": 20
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 10,
+    "title": "클라우드 아키텍처 1",
+    "pages": [
+      6,
+      8,
+      9,
+      12
+    ],
+    "stem": "작업이 끝난 자원을 공용 집합으로 반환해 다른 서비스에 재할당하는 방식은?",
+    "choices": [
+      "자원 사용량의 기록 중단",
+      "자원의 영구 폐기",
+      "리소스 풀링",
+      "특정 사용자의 무기한 점유"
+    ],
+    "answer": 3,
+    "explain": "리소스 풀링은 추상화된 자원을 모아 두고 필요에 따라 할당·회수하는 방식이다. 유휴 자원을 다른 작업에 재사용할 수 있다.",
+    "statement": "리소스 사용 시간과 양을 모니터링한 기록은 사용량 기반 과금의 근거로 활용할 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 자원의 할당·런타임·반환을 추적하여 과금 정보와 가용 자원 정보를 얻는다고 설명한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_10강_강의록.pdf",
+    "pdf_page_count": 19
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 11,
+    "title": "클라우드 아키텍처 2",
+    "pages": [
+      4,
+      5,
+      6,
+      8,
+      10
+    ],
+    "stem": "프라이빗 클라우드의 용량을 넘는 일시적 부하를 퍼블릭 클라우드로 넘기는 방식은?",
+    "choices": [
+      "RAID 미러링",
+      "클라우드 버스팅",
+      "모든 자원을 영구 온프레미스로 이전",
+      "데이터 압축만 수행"
+    ],
+    "answer": 2,
+    "explain": "클라우드 버스팅은 프라이빗 환경의 일부 워크로드를 퍼블릭으로 일시 확장하는 방식이다. 전송 시간과 보안·규정 조건도 고려한다.",
+    "statement": "오토 스케일링에서는 CPU 사용률 등의 조건에 따라 서버를 추가할 수도, 사용이 끝난 자원을 반환할 수도 있다.",
+    "truth": true,
+    "oxexplain": "자동화된 확장 리스너와 정책을 통해 확장·축소를 수행한다. 부하분산과 리소스 풀링이 이를 뒷받침한다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_11강_강의록.pdf",
+    "pdf_page_count": 19
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 12,
+    "title": "클라우드 컴퓨팅의 미래",
+    "pages": [
+      5,
+      6,
+      7,
+      15
+    ],
+    "stem": "현장 센서 데이터의 즉각적인 처리를 위해 생성 지점 가까이에서 계산하는 것은?",
+    "choices": [
+      "장기 보관만 수행하는 오프라인 백업",
+      "네트워크 지연을 무조건 늘리는 방식",
+      "모든 데이터를 반드시 먼 중앙 서버로 전송하는 방식",
+      "엣지 컴퓨팅"
+    ],
+    "answer": 4,
+    "explain": "엣지는 데이터 발생 위치 가까이에서 지연에 민감한 작업을 처리한다. 중앙 클라우드는 장기 저장과 전역 분석 등의 역할을 수행할 수 있다.",
+    "statement": "엣지 컴퓨팅을 도입하면 중앙 클라우드의 장기 저장·대규모 분석 역할은 반드시 사라진다.",
+    "truth": false,
+    "oxexplain": "강의는 엣지가 클라우드를 대체하는 것이 아니라 보완하는 계층이라고 설명한다. 역할을 분담하는 구조다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_12강_강의록.pdf",
+    "pdf_page_count": 22
+  },
+  {
+    "course": "cloud-computing",
+    "lecture": 13,
+    "title": "클라우드 서비스 트렌드",
+    "pages": [
+      7,
+      8,
+      9,
+      12
+    ],
+    "stem": "강의에서 AWS 서비스의 기능 연결로 제시한 것은?",
+    "choices": [
+      "EC2—전자우편 전용, S3—CPU, RDS—문서 글꼴",
+      "EC2—물리 매장, S3—프린터, RDS—화상회의만",
+      "EC2—DNS만, S3—운영체제 패치만, RDS—이미지 편집만",
+      "EC2—컴퓨팅, S3—스토리지, RDS—관계형 DB"
+    ],
+    "answer": 4,
+    "explain": "강의는 사업자별 대표 서비스를 기능과 연결한다. 이 문항은 PDF의 분류를 확인하며 실시간 요금·점유율을 묻지 않는다.",
+    "statement": "강의의 국내 CSP 이용률 표는 복수응답이므로 항목의 백분율을 반드시 합계 100%로 해석하면 안 된다.",
+    "truth": true,
+    "oxexplain": "PDF는 해당 이용률을 복수응답 기준이라고 명시한다. 응답자가 여러 서비스를 이용하면 합계가 100%를 넘을 수 있다.",
+    "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_13강_강의록.pdf",
+    "pdf_page_count": 20
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 1,
+    "title": "컴파일러의 개요",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "어셈블리어 프로그램을 기계어 프로그램으로 번역하는 도구는?",
+    "choices": [
+      "구문 트리",
+      "어셈블러",
+      "링크된 라이브러리의 이름",
+      "프리프로세서"
+    ],
+    "answer": 2,
+    "explain": "강의의 번역기 구분에서 어셈블러는 어셈블리어를 기계어로 변환한다. 컴파일러와 인터프리터의 역할도 입력·출력을 기준으로 구분한다.",
+    "statement": "강의에서 프리프로세서는 고급언어 형태의 입력을 고급언어 형태로 변환하는 전처리 도구로 제시된다.",
+    "truth": true,
+    "oxexplain": "전처리의 출력이 반드시 최종 기계어인 것은 아니다. 이후 컴파일 과정의 입력이 될 수 있다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_01강_강의록(컬러).pdf",
+    "pdf_page_count": 69
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 2,
+    "title": "형식 언어와 형식 문법",
+    "pages": [
+      4,
+      5
+    ],
+    "stem": "첫 글자는 소문자 영문자, 이후에는 소문자 영문자 또는 숫자를 쓰며 길이는 8자 이내인 식별자 규칙에 맞는 것은?",
+    "choices": [
+      "ab-c",
+      "abcdefghi",
+      "2abc",
+      "a2b3"
+    ],
+    "answer": 4,
+    "explain": "a2b3은 영문자로 시작하며 이후 글자와 길이 조건을 만족한다. 2abc는 첫 글자, ab-c는 허용 기호, abcdefghi는 길이 조건을 위반한다.",
+    "statement": "이 문항의 식별자 규칙은 숫자로 시작하는 문자열도 허용한다.",
+    "truth": false,
+    "oxexplain": "첫 글자는 영문자여야 한다. 숫자는 첫 글자 이후 위치에서만 허용된다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_02강_강의록(컬러).pdf",
+    "pdf_page_count": 63
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 3,
+    "title": "유한 오토마타",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "유한 오토마타를 문자열 인식기로 사용할 때 확인하려는 것은?",
+    "choices": [
+      "입력 파일의 저장장치 가격",
+      "입력 문자열이 정해진 언어의 문장인지 여부",
+      "모든 문맥 자유 문법의 유도 트리 전체",
+      "프로그램의 최적 실행 시간을 항상 정확히 계산한 값"
+    ],
+    "answer": 2,
+    "explain": "유한 오토마타는 상태와 입력에 따라 이동하여 문자열의 수용 여부를 판단한다. 강의는 식별자 규칙을 인식하는 예를 제시한다.",
+    "statement": "영문자로 시작하고 이후 영문자나 숫자를 허용하는 규칙에서는 abc를 식별자로 인식할 수 있다.",
+    "truth": true,
+    "oxexplain": "첫 입력 a로 허용 상태에 들어가고 b, c를 차례로 읽어도 허용되는 전이를 따른다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_03강_강의록(컬러).pdf",
+    "pdf_page_count": 68
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 4,
+    "title": "DFA의 구현과 동치관계",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "DFA의 시작상태가 S0이고 δ(S0,a)=S1, δ(S1,b)=S0, δ(S0,c)=S2라면 abc를 읽은 뒤 상태는?",
+    "choices": [
+      "S1",
+      "입력을 읽기 전의 상태로 무조건 복귀",
+      "S2",
+      "S0"
+    ],
+    "answer": 3,
+    "explain": "전이를 입력 순서대로 적용하면 S0 → S1 → S0 → S2이다. 문자열의 마지막 상태와 수용상태 집합을 비교하여 수용을 판정한다.",
+    "statement": "이 DFA에서 수용상태가 S2뿐이라면 abc는 수용된다.",
+    "truth": true,
+    "oxexplain": "모든 입력을 소비한 뒤 S2에 있으므로 수용된다. 중간 상태에 잠시 도달했다는 사실만으로 판정하지 않는다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_04강_강의록(컬러).pdf",
+    "pdf_page_count": 54
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 5,
+    "title": "어휘분석과 LEX",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "ABC := E * 3.14 + ABC/E;를 강의의 토큰 규칙으로 나눴을 때 토큰 수는?",
+    "choices": [
+      "10개",
+      "문자 수와 같은 24개",
+      "11개",
+      "9개"
+    ],
+    "answer": 1,
+    "explain": "ABC, :=, E, *, 3.14, +, ABC, /, E, ;의 10개다. :=와 3.14를 각각 하나의 토큰으로 센다.",
+    "statement": "어휘분석은 원시프로그램을 토큰이라는 의미 있는 문법 단위로 나누는 과정이다.",
+    "truth": true,
+    "oxexplain": "식별자·상수·예약어·연산자·구분자 등을 구분하고 구문분석기에 전달할 단위를 만든다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_05강_강의록(컬러).pdf",
+    "pdf_page_count": 47
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 6,
+    "title": "문맥 자유 문법의 효율화",
+    "pages": [
+      4,
+      5,
+      34
+    ],
+    "stem": "E → E+E 또는 E*E 또는 숫자라는 규칙만으로 3+4*5를 분석할 때 서로 다른 두 구조가 가능하다. 이 문법의 문제는?",
+    "choices": [
+      "모든 입력을 반드시 거부함",
+      "모호성",
+      "토큰을 전혀 만들 수 없음",
+      "언어에 숫자가 존재하지 않음"
+    ],
+    "answer": 2,
+    "explain": "덧셈을 먼저 묶는 구조와 곱셈을 먼저 묶는 구조가 생길 수 있다. 같은 문장에 다른 유도 트리가 존재하는 것이 모호성이다.",
+    "statement": "문맥 자유 문법은 어휘 단위만이 아니라 IF-THEN-ELSE 같은 문장 구조를 기술하는 데 사용된다.",
+    "truth": true,
+    "oxexplain": "강의는 정규언어의 어휘와 문맥 자유 언어의 문장 구조를 구분한다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_06강_강의록(컬러).pdf",
+    "pdf_page_count": 88
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 7,
+    "title": "구문분석",
+    "pages": [
+      5,
+      6,
+      7,
+      22,
+      23
+    ],
+    "stem": "입력 문장의 핸들을 생성규칙의 왼쪽 비종단기호로 축약하며 시작기호로 접근하는 방식은?",
+    "choices": [
+      "문자 인코딩 변경",
+      "상향식 구문분석",
+      "기호표 항목의 정렬만",
+      "시작기호에서 좌단유도만 하는 하향식 분석"
+    ],
+    "answer": 2,
+    "explain": "상향식 분석은 입력으로부터 구조를 축약해 올라간다. 우단유도를 역순으로 따라가는 것과 연결된다.",
+    "statement": "하향식 분석은 시작기호에서 문장 방향으로 전개하고, 상향식 분석은 입력 문장에서 시작기호 방향으로 축약한다.",
+    "truth": true,
+    "oxexplain": "방향을 구분하면 파스 트리의 생성 순서와 shift-reduce의 역할을 이해하기 쉽다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_07강_강의록(컬러).pdf",
+    "pdf_page_count": 88
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 8,
+    "title": "단순순위 구문분석",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "shift-reduce 분석에서 reduce의 설명으로 적절한 것은?",
+    "choices": [
+      "스택의 핸들을 대응하는 생성규칙의 왼쪽 기호로 바꾼다.",
+      "다음 입력 기호를 무조건 삭제한다.",
+      "모든 스택을 매 단계 초기화한다.",
+      "입력 문자열에 임의의 토큰을 삽입한다."
+    ],
+    "answer": 1,
+    "explain": "shift는 다음 입력을 스택으로 이동시키는 행동이고 reduce는 핸들을 비종단기호로 축약하는 행동이다.",
+    "statement": "강의의 id+id*id 분석 예는 곱셈 부분을 축약한 뒤 덧셈 부분을 축약한다.",
+    "truth": true,
+    "oxexplain": "E*E를 먼저 E로 줄이고 이후 E+E를 줄이는 예로 연산 순서를 보여 준다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_08강_강의록(컬러).pdf",
+    "pdf_page_count": 62
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 9,
+    "title": "LR 구문분석",
+    "pages": [
+      6,
+      7
+    ],
+    "stem": "생성규칙 A → XYZ의 LR(0) 항목 중 오른쪽 부분을 모두 인식했음을 나타내는 것은?",
+    "choices": [
+      "A → X·YZ",
+      "A → XYZ·",
+      "A → XY·Z",
+      "A → ·XYZ"
+    ],
+    "answer": 2,
+    "explain": "점은 어느 위치까지 인식했는지 나타낸다. 끝에 있는 항목은 해당 규칙으로 축약 가능한 reduce 항목이다.",
+    "statement": "LR(0) 항목에서 점을 이동시키면 새로운 생산규칙 자체가 만들어진다.",
+    "truth": false,
+    "oxexplain": "생성규칙은 그대로이고 인식 진행 위치를 표시하는 항목이 달라진다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_09강_강의록(컬러).pdf",
+    "pdf_page_count": 74
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 10,
+    "title": "CLR 구문분석",
+    "pages": [
+      16,
+      17
+    ],
+    "stem": "LR(1) 항목 [A → α·β, a]에서 a가 나타내는 것은?",
+    "choices": [
+      "생성규칙의 왼쪽 비종단기호 개수",
+      "항상 현재 스택의 맨 아래 기호",
+      "축약 판단 등에 사용하는 lookahead 기호",
+      "이미 처리한 문자열의 전체 길이"
+    ],
+    "answer": 3,
+    "explain": "LR(1) 항목은 LR(0)의 진행 위치에 lookahead 정보를 추가한다. 더 구체적인 문맥으로 축약 대상을 구분하는 데 사용한다.",
+    "statement": "LR(1) closure에서 [A → α·Bβ, a]로부터 B의 항목을 추가할 때 FIRST(βa)를 고려한다.",
+    "truth": true,
+    "oxexplain": "강의는 추가 항목의 lookahead b를 FIRST(βa)에서 구한다. FOLLOW(B)를 무조건 그대로 사용하는 방식과 구별한다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_10강_강의록(컬러).pdf",
+    "pdf_page_count": 59
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 11,
+    "title": "LALR 구문분석",
+    "pages": [
+      6,
+      10,
+      11,
+      13
+    ],
+    "stem": "같은 LR(0) 핵심을 가진 CLR 상태들을 합치면서 lookahead를 합집합으로 모으는 기법은?",
+    "choices": [
+      "어휘분석 토큰의 문자열 연결",
+      "모든 CLR 상태를 조건 없이 하나로 합치는 기법",
+      "lookahead를 전부 삭제하는 기법",
+      "LALR 구문분석"
+    ],
+    "answer": 4,
+    "explain": "LALR은 같은 핵심의 상태를 합쳐 표 크기를 줄인다. 예시에서 c,d와 $ lookahead가 합쳐진다. 모든 상태를 임의로 합치는 것은 아니다.",
+    "statement": "LALR은 CLR의 큰 파싱표를 효율화하려는 목적과 연결된다.",
+    "truth": true,
+    "oxexplain": "강의는 CLR의 lookahead 계산 부담과 파싱표 크기를 문제로 제시하고 LALR을 도입한다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_11강_강의록(컬러).pdf",
+    "pdf_page_count": 67
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 12,
+    "title": "하향식 구문분석",
+    "pages": [
+      5,
+      6,
+      7,
+      16
+    ],
+    "stem": "A → aB 또는 aC를 입력 한 기호 a만 보고 즉시 고르기 어려운 이유는?",
+    "choices": [
+      "두 대안 모두 반드시 공문자열이기 때문이다.",
+      "A가 종단기호이기 때문이다.",
+      "a가 입력에 나타날 수 없기 때문이다.",
+      "두 대안의 FIRST 집합에 a가 공통으로 포함되기 때문이다."
+    ],
+    "answer": 4,
+    "explain": "LL 조건은 대안들의 FIRST 집합이 겹치지 않는 것을 요구한다. 공통 접두부를 분리하는 변환 등을 검토할 수 있다.",
+    "statement": "공문자열을 유도하는 대안이 있을 때는 FIRST 집합뿐 아니라 왼쪽 비종단기호의 FOLLOW 집합도 살펴야 한다.",
+    "truth": true,
+    "oxexplain": "ε 대안을 선택할 입력을 FOLLOW로 판단하므로 다른 대안의 FIRST와 충돌하는지 확인해야 한다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_12강_강의록(컬러).pdf",
+    "pdf_page_count": 61
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 13,
+    "title": "YACC와 Bison",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "LEX와 YACC의 역할 연결로 적절한 것은?",
+    "choices": [
+      "둘 다 목적기계의 하드웨어만 생성",
+      "LEX—어휘분석기, YACC—구문분석기",
+      "LEX—구문분석기, YACC—어휘분석기",
+      "둘 다 입력 문법과 무관한 압축 도구"
+    ],
+    "answer": 2,
+    "explain": "LEX는 정규표현 기반 어휘분석기를, YACC는 문법규칙 기반 구문분석기를 만든다. 어휘분석기가 제공하는 토큰을 구문분석기가 사용한다.",
+    "statement": "강의의 YACC는 내부에서 LEX가 생성한 yylex()를 호출해 토큰을 받을 수 있다.",
+    "truth": true,
+    "oxexplain": "yylex()를 통한 토큰 전달은 두 도구의 연동 구조를 설명하는 핵심이다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_13강_강의록(컬러).pdf",
+    "pdf_page_count": 56
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 14,
+    "title": "의미분석과 중간언어",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "변수 선언 처리에서 변수 이름과 함께 기호표에 등록할 정보로 적절한 것은?",
+    "choices": [
+      "변수와 무관한 다른 파일의 압축률",
+      "유형 설명자와 관련 정보",
+      "소스코드의 배경색만",
+      "사용자 모니터의 제조사만"
+    ],
+    "answer": 2,
+    "explain": "의미분석은 이름에 유형 등 의미 정보를 연결한다. 유형의 크기·성격은 기억장소 배정에도 활용된다.",
+    "statement": "구문적으로 올바른 변수 선언이라면 이후 의미분석에서 유형 정보는 필요하지 않다.",
+    "truth": false,
+    "oxexplain": "구문 구조와 의미 정보는 역할이 다르다. 선언의 유형 정보를 등록하고 사용 시 활용해야 한다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_14강_강의록(컬러).pdf",
+    "pdf_page_count": 65
+  },
+  {
+    "course": "compiler-construction",
+    "lecture": 15,
+    "title": "최적화와 목적코드 생성",
+    "pages": [
+      5,
+      6,
+      7
+    ],
+    "stem": "B와 C가 바뀌지 않는 구간에서 여러 번 등장하는 B+C를 T에 한 번 계산해 재사용하는 최적화는?",
+    "choices": [
+      "공통부분식 제거",
+      "기호표 삭제",
+      "매 반복마다 같은 식을 더 많이 계산하기",
+      "모든 상수를 변수로 변환하기"
+    ],
+    "answer": 1,
+    "explain": "동일한 피연산자 값으로 반복되는 공통 식의 계산 결과를 재사용한다. 중간에 B 또는 C가 바뀌면 재사용 가능성을 다시 판단해야 한다.",
+    "statement": "루프 밖으로 B+C 계산을 옮기려면 루프 실행 동안 관련 값이 불변인지 확인해야 한다.",
+    "truth": true,
+    "oxexplain": "코드 이동은 루프 불변 계산을 밖으로 옮기는 기법이다. 값이 변하는 식을 무조건 이동하면 프로그램 의미가 달라진다.",
+    "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_15강_강의록(컬러).pdf",
+    "pdf_page_count": 99
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 1,
+    "title": "신경망 개요",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "단층 퍼셉트론의 표현 능력에 대한 설명으로 옳은 것은?",
+    "choices": [
+      "선형 분리 가능한 문제를 표현하지만 XOR은 해결하지 못한다.",
+      "은닉층이 항상 두 개 있다.",
+      "모든 비선형 분류 문제를 해결한다.",
+      "역전파 없이 모든 함수를 정확하게 학습한다."
+    ],
+    "answer": 1,
+    "explain": "단층 퍼셉트론의 결정경계는 선형이다. XOR처럼 하나의 직선으로 분리할 수 없는 문제에는 은닉층과 비선형 변환이 필요하다.",
+    "statement": "다층 신경망은 단층 퍼셉트론의 표현상 한계를 확장한다.",
+    "truth": true,
+    "oxexplain": "은닉층의 비선형 변환을 조합하면 더 복잡한 결정경계를 표현할 수 있다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_01강_강의록(컬러).pdf",
+    "pdf_page_count": 44
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 2,
+    "title": "다층 퍼셉트론과 역전파",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "XOR 분류를 위해 다층 퍼셉트론의 은닉층이 하는 역할은?",
+    "choices": [
+      "학습 데이터 수를 자동으로 두 배 늘린다.",
+      "정답 레이블을 입력 데이터에서 삭제한다.",
+      "입력을 변환해 출력층에서 구분할 수 있는 표현을 만든다.",
+      "모든 입력을 같은 상수로 바꾼다."
+    ],
+    "answer": 3,
+    "explain": "은닉층은 입력 공간을 변환한다. 서로 다른 경계를 조합하여 단일 선형 경계로는 구분할 수 없는 패턴을 분리할 수 있다.",
+    "statement": "은닉층이 있더라도 모든 층이 선형 변환만 수행하면 전체도 선형 변환으로 합칠 수 있다.",
+    "truth": true,
+    "oxexplain": "여러 선형 변환의 합성은 선형 변환이다. 비선형 활성화가 다층 구조의 표현 능력에 중요하다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_02강_강의록(컬러).pdf",
+    "pdf_page_count": 61
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 3,
+    "title": "딥러닝 프레임워크",
+    "pages": [
+      4,
+      5
+    ],
+    "stem": "딥러닝 프레임워크의 자동 미분 기능을 사용하는 직접적인 목적은?",
+    "choices": [
+      "학습 데이터의 정답을 자동으로 보장하기 위해",
+      "모든 하이퍼파라미터 탐색을 없애기 위해",
+      "과적합이 생길 가능성을 제거하기 위해",
+      "손실에 대한 파라미터의 미분을 계산하여 학습에 활용하기 위해"
+    ],
+    "answer": 4,
+    "explain": "프레임워크는 층, 손실함수, 최적화와 자동 미분을 제공한다. 자동 미분은 계산 그래프의 연산에 따른 기울기 계산을 지원한다.",
+    "statement": "프레임워크를 사용하면 데이터나 모델의 적합성을 검토할 필요가 없다.",
+    "truth": false,
+    "oxexplain": "프레임워크는 구현을 지원하지만 데이터 품질, 모델 선택, 평가 설계는 여전히 필요하다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_03강_강의록(컬러).pdf",
+    "pdf_page_count": 51
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 4,
+    "title": "학습 기술 1",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "경사하강법으로 손실을 줄이려면 기본적으로 파라미터를 어느 방향으로 갱신하는가?",
+    "choices": [
+      "현재 손실의 기울기와 같은 방향",
+      "손실과 무관한 고정 방향",
+      "현재 손실의 기울기 반대 방향",
+      "항상 파라미터를 0으로 만드는 방향"
+    ],
+    "answer": 3,
+    "explain": "기울기는 국소적으로 함수가 가장 빠르게 증가하는 방향이다. 경사하강법은 적절한 학습률로 그 반대 방향으로 이동한다.",
+    "statement": "비볼록 손실에 경사하강법을 적용하면 항상 전역 최솟값에 도달한다.",
+    "truth": false,
+    "oxexplain": "비볼록 함수에는 여러 국소 구조가 있다. 경사하강법을 적용했다는 사실만으로 전역 최적해가 보장되지는 않는다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_04강_강의록(컬러).pdf",
+    "pdf_page_count": 40
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 5,
+    "title": "학습 기술 2",
+    "pages": [
+      4,
+      6
+    ],
+    "stem": "모멘텀 방식의 핵심은?",
+    "choices": [
+      "학습률을 무조건 0으로 고정한다.",
+      "이전 갱신의 방향을 현재 갱신에 반영한다.",
+      "매 단계에서 이전 갱신 정보를 모두 버린다.",
+      "손실함수 없이 가중치를 선택한다."
+    ],
+    "answer": 2,
+    "explain": "모멘텀은 이전 이동의 누적 효과를 반영한다. 일관된 방향으로는 이동을 이어가고 방향이 교대로 바뀌는 진동을 완화할 수 있다.",
+    "statement": "모멘텀은 이전 갱신과 현재 기울기를 함께 고려한다.",
+    "truth": true,
+    "oxexplain": "현재 기울기만 사용하는 기본 경사하강법과 달리 과거 이동 정보를 활용한다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_05강_강의록(컬러).pdf",
+    "pdf_page_count": 52
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 6,
+    "title": "합성곱 신경망 1",
+    "pages": [
+      5,
+      7
+    ],
+    "stem": "합성곱층에서 필터를 공간 위치를 따라 이동시키며 계산한 결과는?",
+    "choices": [
+      "훈련 데이터의 파일명",
+      "특징 맵",
+      "정답 레이블 목록",
+      "학습률 일정표"
+    ],
+    "answer": 2,
+    "explain": "필터는 국소 영역과 연산하여 위치별 반응을 만든다. 같은 필터를 여러 위치에 적용한 반응들이 특징 맵을 구성한다.",
+    "statement": "RGB 영상은 일반적으로 색상 채널이 3개다.",
+    "truth": true,
+    "oxexplain": "빨강·초록·파랑 채널을 사용한다. 공간 크기와 채널 수를 구분해야 한다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_06강_강의록(컬러).pdf",
+    "pdf_page_count": 40
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 7,
+    "title": "합성곱 신경망 2: LeNet-5",
+    "pages": [
+      6,
+      7
+    ],
+    "stem": "32×32 입력에 5×5 필터, 보폭 1, 패딩 0을 적용하면 출력의 공간 크기는?",
+    "choices": [
+      "32×32",
+      "5×5",
+      "28×28",
+      "16×16"
+    ],
+    "answer": 3,
+    "explain": "각 축 출력 크기는 (32−5)/1+1=28이다. LeNet-5의 C1은 이러한 공간 크기를 갖는 특징 맵을 만든다.",
+    "statement": "특징 맵의 개수와 각 특징 맵의 가로·세로 크기는 같은 개념이다.",
+    "truth": false,
+    "oxexplain": "필터 개수는 출력 채널 수에, 필터 크기·보폭·패딩은 공간 크기에 영향을 준다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_07강_강의록(컬러).pdf",
+    "pdf_page_count": 32
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 8,
+    "title": "심층 합성곱 신경망 1",
+    "pages": [
+      6,
+      7
+    ],
+    "stem": "강의에서 소개한 AlexNet의 구성으로 적절한 것은?",
+    "choices": [
+      "인코더와 디코더 각각 6개",
+      "순환층만 8개",
+      "합성곱층 5개와 완전연결층 3개",
+      "합성곱층 없이 완전연결층 1개"
+    ],
+    "answer": 3,
+    "explain": "AlexNet은 5개 합성곱층과 3개 완전연결층을 사용한 심층 CNN이다. ReLU, 데이터 증강, 드롭아웃 등의 학습 기법도 활용했다.",
+    "statement": "AlexNet에서 사용한 드롭아웃은 모델 학습과 관련된 기법이다.",
+    "truth": true,
+    "oxexplain": "드롭아웃은 학습 중 일부 활성값을 제외하여 과적합을 줄이는 데 활용하는 기법이다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_08강_강의록(컬러).pdf",
+    "pdf_page_count": 38
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 9,
+    "title": "심층 합성곱 신경망 2",
+    "pages": [
+      7
+    ],
+    "stem": "Inception 모듈의 특징으로 적절한 것은?",
+    "choices": [
+      "한 종류의 필터 출력만 남기고 다른 분기를 삭제한다.",
+      "합성곱 대신 시간 순환만 사용한다.",
+      "모든 공간 정보를 입력 즉시 하나의 평균값으로 만든다.",
+      "서로 다른 크기의 합성곱과 풀링 분기 결과를 결합한다."
+    ],
+    "answer": 4,
+    "explain": "Inception은 여러 연산 경로의 특징을 결합하여 서로 다른 공간 규모의 정보를 활용한다.",
+    "statement": "Inception의 병렬 분기들은 반드시 같은 필터 크기만 사용한다.",
+    "truth": false,
+    "oxexplain": "여러 크기의 합성곱과 풀링을 병렬로 활용하는 구조가 핵심이다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_09강_강의록(컬러).pdf",
+    "pdf_page_count": 41
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 10,
+    "title": "오토인코더와 GAN",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "오토인코더의 기본 학습 목표는?",
+    "choices": [
+      "잠재 표현을 사용하지 않고 파일을 그대로 복사한다.",
+      "입력과 무관한 정답 클래스를 반드시 예측한다.",
+      "인코딩한 표현에서 입력을 복원하도록 재구성 오차를 줄인다.",
+      "손실을 최대화하여 복원을 방해한다."
+    ],
+    "answer": 3,
+    "explain": "인코더는 입력을 잠재 표현으로 바꾸고 디코더는 이를 복원한다. 재구성 오차를 줄이는 과정에서 데이터의 표현을 학습한다.",
+    "statement": "오토인코더의 압축 표현은 항상 입력 정보를 손실 없이 보존한다.",
+    "truth": false,
+    "oxexplain": "강의는 손실 압축의 성격을 설명한다. 재구성 목표가 있다고 해서 모든 정보가 완벽히 보존되는 것은 아니다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_10강_강의록(컬러).pdf",
+    "pdf_page_count": 39
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 11,
+    "title": "순환 신경망 1",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "stem": "RNN이 순서 정보를 처리하는 기본 방식은?",
+    "choices": [
+      "시간 단계마다 반드시 새로운 모델을 따로 학습한다.",
+      "모든 입력 순서를 무작위로 바꾸어 없앤다.",
+      "현재 입력과 이전 은닉 상태를 이용해 현재 은닉 상태를 계산한다.",
+      "현재 입력을 이전 정보와 완전히 독립적으로만 처리한다."
+    ],
+    "answer": 3,
+    "explain": "은닉 상태가 이전 단계의 정보를 전달한다. 같은 순환 구조를 시간에 따라 펼쳐 시퀀스를 처리한다.",
+    "statement": "기본 RNN은 시간 단계마다 순환 파라미터를 공유한다.",
+    "truth": true,
+    "oxexplain": "시간에 따라 펼친 계산 노드가 여러 개여도 같은 가중치를 반복 사용한다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_11강_강의록(컬러).pdf",
+    "pdf_page_count": 33
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 12,
+    "title": "순환 신경망 2",
+    "pages": [
+      5,
+      6,
+      7
+    ],
+    "stem": "강의의 nn.Module 구현에서 forward가 담당하는 것은?",
+    "choices": [
+      "입력으로부터 출력을 계산하는 순전파 절차",
+      "모든 파라미터를 문자열로만 저장하는 절차",
+      "훈련 데이터의 저작권을 검사하는 절차",
+      "클래스 이름을 파일명으로 바꾸는 절차"
+    ],
+    "answer": 1,
+    "explain": "__init__에서 사용할 층과 상태를 정의하고 forward에서 그것들을 연결하여 입력의 계산 흐름을 기술한다.",
+    "statement": "__init__에서 층을 선언하면 forward의 계산 흐름은 작성할 필요가 없다.",
+    "truth": false,
+    "oxexplain": "층의 구성과 입력을 처리하는 순전파 절차는 구분된다. 정의한 층을 어떤 순서로 적용할지 명시해야 한다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_12강_강의록(컬러).pdf",
+    "pdf_page_count": 36
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 13,
+    "title": "트랜스포머 1",
+    "pages": [
+      5,
+      6,
+      7
+    ],
+    "stem": "트랜스포머가 RNN의 순차 계산 병목을 완화하는 핵심 방식은?",
+    "choices": [
+      "모든 토큰을 하나의 고정 상수로 바꾼다.",
+      "입력 사이의 관계를 계산에서 제외한다.",
+      "이전 은닉 상태 계산이 끝날 때까지 항상 한 위치씩만 처리한다.",
+      "어텐션으로 위치 간 관계를 계산하여 층 내 병렬 처리를 활용한다."
+    ],
+    "answer": 4,
+    "explain": "셀프 어텐션은 시퀀스 내 위치 간 관계를 직접 계산한다. RNN의 시간 단계별 의존 구조와 달라 학습 시 병렬 계산에 유리하다.",
+    "statement": "트랜스포머의 셀프 어텐션은 입력의 다른 위치와의 관계를 활용한다.",
+    "truth": true,
+    "oxexplain": "각 위치의 표현을 다른 위치의 정보와 가중 결합하여 문맥을 반영한다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_13강_강의록(컬러).pdf",
+    "pdf_page_count": 33
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 14,
+    "title": "트랜스포머 2",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "강의의 Transformer 생성자에서 d_model이 뜻하는 것은?",
+    "choices": [
+      "전체 학습 문서 수",
+      "출력 문장의 문자 수",
+      "입력 임베딩의 차원",
+      "에포크 수"
+    ],
+    "answer": 3,
+    "explain": "d_model은 토큰 표현의 벡터 차원을 나타낸다. nhead, 인코더·디코더 층 수 등의 설정과 구분해야 한다.",
+    "statement": "num_encoder_layers는 인코더 층의 개수를 설정하는 값이다.",
+    "truth": true,
+    "oxexplain": "모델 표현의 차원과 층을 반복하는 깊이는 별개의 설정이다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_14강_강의록(컬러).pdf",
+    "pdf_page_count": 38
+  },
+  {
+    "course": "deep-learning",
+    "lecture": 15,
+    "title": "초거대 언어 모델",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "stem": "사전 학습한 언어 모델을 특정 감정 분석 데이터로 추가 학습하는 과정은?",
+    "choices": [
+      "모든 파라미터를 영구 삭제",
+      "입력 토큰을 단순 정렬",
+      "미세 조정",
+      "학습과 무관한 이미지 압축"
+    ],
+    "answer": 3,
+    "explain": "일반 데이터에서 학습한 표현을 바탕으로 목표 과제의 데이터에 맞춰 파라미터를 조정하는 전이 학습 방식이다.",
+    "statement": "언어 모델은 단어의 등장 확률을 예측하는 모델로 볼 수 있다.",
+    "truth": true,
+    "oxexplain": "예측한 확률 분포에서 다음 단어를 반복 선택하면 텍스트를 생성할 수 있다.",
+    "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_15강_강의록(컬러).pdf",
+    "pdf_page_count": 42
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 1,
+    "title": "빅데이터의 개요 1",
+    "pages": [
+      34
+    ],
+    "stem": "거래 기록이 초당 계속 생성되고 짧은 시간 안에 처리해야 한다는 특성과 가장 가까운 3V는?",
+    "choices": [
+      "Variety",
+      "Value",
+      "Volume",
+      "Velocity"
+    ],
+    "answer": 4,
+    "explain": "Velocity는 생성·유입·처리의 속도와 관계된다. Volume은 규모, Variety는 형태의 다양성이다. Value는 강의의 5V에서 추가된다.",
+    "statement": "강의에서 3V는 규모·다양성·속도로 구성된다.",
+    "truth": true,
+    "oxexplain": "Volume, Variety, Velocity를 구분한다. 정확성·가치는 5V 설명에서 추가되는 요소다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_01강_빅데이터의 개요1.pdf",
+    "pdf_page_count": 42
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 2,
+    "title": "빅데이터의 개요 2",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "어떤 모델이 높은 예측력을 보였다는 사실만으로 확정할 수 없는 것은?",
+    "choices": [
+      "입력 변수와 결과 사이의 인과관계",
+      "모델을 평가할 필요성",
+      "예측과 설명을 구분할 필요성",
+      "검증 자료에서 측정한 예측 성능"
+    ],
+    "answer": 1,
+    "explain": "예측력이 높다는 것과 원인을 규명했다는 것은 다르다. 데이터의 편향과 수집 과정, 분석 목적을 함께 해석해야 한다.",
+    "statement": "데이터가 많으면 수집 편향은 자동으로 없어지고 공정한 수집 절차는 불필요하다.",
+    "truth": false,
+    "oxexplain": "강의는 빅데이터에서도 편의가 존재할 수 있음을 지적한다. 양만으로 자료의 대표성과 분석의 공정성이 보장되지 않는다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_02강_빅데이터의 개요2.pdf",
+    "pdf_page_count": 25
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 3,
+    "title": "빅데이터의 수집과 활용 1",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "기업 업무 과정에서 생성되어 내부 데이터베이스에 저장된 인사·회계 기록의 분류는?",
+    "choices": [
+      "공개 API에서만 제공되는 데이터",
+      "외부 공개 SNS 데이터만",
+      "웹 크롤링으로만 얻는 데이터",
+      "내부 데이터"
+    ],
+    "answer": 4,
+    "explain": "자료가 어디서 생성되고 관리되는지를 기준으로 내부·외부 원천을 구분한다. 내부 업무 기록은 일반적으로 비공개일 수 있다.",
+    "statement": "빅데이터 수집 과정에는 여러 원천의 자료를 변환하고 통합하는 작업도 포함될 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 검색·수집·변환의 연속 과정과 비정형·반정형 데이터를 분석 가능한 형태로 바꾸는 과정을 설명한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_03강_빅데이터의 수집과 활용1.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 4,
+    "title": "빅데이터의 수집과 활용 2",
+    "pages": [
+      4
+    ],
+    "stem": "강의에서 뉴스 통합 데이터베이스에 분석 기능을 접목한 서비스로 소개하는 것은?",
+    "choices": [
+      "빅카인즈(BIGKinds)",
+      "KOSIS의 국가통계 표만",
+      "HDFS의 파일 블록",
+      "Dask의 작업 스케줄러"
+    ],
+    "answer": 1,
+    "explain": "빅카인즈는 한국언론진흥재단의 뉴스 분석 서비스로 소개된다. 통계 포털이나 분산 처리 프레임워크와 역할이 다르다.",
+    "statement": "강의는 뉴스 데이터가 검색 데이터에 비해 키워드가 명확하고 길이가 길어 분석에 유용할 수 있다고 설명한다.",
+    "truth": true,
+    "oxexplain": "자료 원천의 특성이 다르므로 뉴스와 검색 데이터를 같은 종류의 기록으로 간주하지 않는다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_04강_빅데이터의 수집과 활용2.pdf",
+    "pdf_page_count": 36
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 5,
+    "title": "텍스트 빅데이터",
+    "pages": [
+      31,
+      32
+    ],
+    "stem": "특정 단어가 한 문서에 자주 나오지만 모든 문서에도 흔하게 등장한다. TF-IDF의 관점에서 적절한 것은?",
+    "choices": [
+      "IDF는 해당 문서의 총 글자 수다.",
+      "TF는 전체 문서 수만 의미한다.",
+      "모든 문서에 나타날수록 IDF가 무조건 더 커진다.",
+      "높은 TF만으로 대표성을 확정하지 않고 IDF도 고려한다."
+    ],
+    "answer": 4,
+    "explain": "TF는 문서 안 빈도, IDF는 전체 자료에서 단어가 얼마나 흔한지와 관련된다. 여러 문서에 흔하면 구분 능력이 낮아질 수 있다.",
+    "statement": "IDF를 log(N/df)로 정의할 때 전체 N개 문서 모두에 등장하는 단어의 IDF는 0이다.",
+    "truth": true,
+    "oxexplain": "df=N이면 log(1)=0이다. 문항의 정의 아래에서 계산한 결과이며 TF와 별개의 요소다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_05강_텍스트 빅데이터.pdf",
+    "pdf_page_count": 40
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 6,
+    "title": "데이터 시각화",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "stem": "두 집단을 비교하는 그래프의 디자인 원칙으로 적절한 것은?",
+    "choices": [
+      "많은 정보는 읽을 수 없어도 한 화면에 모두 넣는다.",
+      "동일한 기준으로 비교 가능하게 하고 자료를 왜곡하지 않는다.",
+      "통계 설명을 모두 제거한다.",
+      "화려함을 위해 축과 비율을 임의로 바꾼다."
+    ],
+    "answer": 2,
+    "explain": "시각화는 인지와 의사결정을 돕는 수단이다. 정직함·간결함·정확성과 비교 가능성이 중요하다.",
+    "statement": "데이터 시각화의 목적은 장식용 이미지를 만드는 것에만 한정된다.",
+    "truth": false,
+    "oxexplain": "강의는 숨은 의미를 발견·설명하고 의사결정에 필요한 통찰을 얻는 인지적 역할을 강조한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_06강_데이터 시각화.pdf",
+    "pdf_page_count": 39
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 7,
+    "title": "추천시스템",
+    "pages": [
+      15
+    ],
+    "stem": "100건의 거래 중 X 포함 거래는 40건, X와 Y 동시 포함 거래는 20건이다. 규칙 X⇒Y의 신뢰도는?",
+    "choices": [
+      "0.4",
+      "0.2",
+      "0.5",
+      "2.0"
+    ],
+    "answer": 3,
+    "explain": "신뢰도는 P(Y|X)=동시 포함 거래 수/X 포함 거래 수=20/40=0.5이다. 지지도 20/100=0.2와 구분한다.",
+    "statement": "이 문항에서 X⇒Y의 지지도는 0.2이다.",
+    "truth": true,
+    "oxexplain": "지지도는 전체 거래 가운데 X와 Y가 함께 포함된 비율이므로 20/100이다. 신뢰도와 분모가 다르다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_07강_추천시스템.pdf",
+    "pdf_page_count": 47
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 8,
+    "title": "기계학습",
+    "pages": [
+      15,
+      35
+    ],
+    "stem": "입력 특성으로 연속적인 주택 가격을 예측하고 정답 가격이 있는 사례로 학습한다. 문제 유형은?",
+    "choices": [
+      "반응변수 없는 차원축소만",
+      "지도학습의 회귀",
+      "라벨 없는 군집분석",
+      "지도학습의 분류"
+    ],
+    "answer": 2,
+    "explain": "정답이 있고 출력이 연속형이면 회귀로 분류한다. 출력이 범주형일 때는 분류 문제와 연결된다.",
+    "statement": "지도학습과 비지도학습을 구분하는 중요한 기준은 학습 데이터의 정답 라벨 유무다.",
+    "truth": true,
+    "oxexplain": "비지도학습은 반응변수 없이 데이터의 구조나 관계를 분석하는 방식이다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_08강_기계학습.pdf",
+    "pdf_page_count": 57
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 9,
+    "title": "빅데이터 의사결정 1",
+    "pages": [
+      16,
+      17
+    ],
+    "stem": "데이터를 모으고 분석 보고서까지 만들었지만 현장의 행동은 바뀌지 않았다. 가치창출에서 빠진 연결은?",
+    "choices": [
+      "저장장치의 이름 변경",
+      "분석 인력과 역량을 제거하는 단계",
+      "통찰을 의사결정과 실행으로 옮기는 단계",
+      "데이터를 무조건 삭제하는 단계"
+    ],
+    "answer": 3,
+    "explain": "강의는 데이터 확보, 통찰력 도출, 의사결정 실행을 연결한다. 자료와 분석 역량만 아니라 결과를 행동으로 옮기는 것이 필요하다.",
+    "statement": "빅데이터의 가치는 저장량만 늘리면 활용 역량과 실행 없이도 자동으로 실현된다.",
+    "truth": false,
+    "oxexplain": "적절한 데이터와 활용할 사람·역량, 결과를 실행할 과정이 함께 필요하다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_09강_빅데이터 의사결정1.pdf",
+    "pdf_page_count": 30
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 10,
+    "title": "빅데이터 의사결정 2",
+    "pages": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "stem": "데이터 기반 의사결정을 시작할 때 가장 먼저 명확히 해야 할 것은?",
+    "choices": [
+      "기존 데이터를 검토 없이 폐기하는 것",
+      "결론을 미리 확정하는 것",
+      "수행할 과업과 해결할 문제",
+      "가능한 모든 분석 도구의 구매"
+    ],
+    "answer": 3,
+    "explain": "과업 정의는 데이터 소스 파악·정리·분석·결론 도출의 기준을 제공한다. 기술 적용 자체가 목표가 되면 안 된다.",
+    "statement": "강의는 데이터 기반 의사결정이 불확실한 모든 상황에서 항상 더 정확하고 빠르다고 단정한다.",
+    "truth": false,
+    "oxexplain": "강의는 생소하고 불확실한 상황에서 데이터 기반 접근이 비효과적일 수 있음을 다룬다. 문제 맥락에 맞게 판단해야 한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_10강_빅데이터 의사결정2.pdf",
+    "pdf_page_count": 28
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 11,
+    "title": "빅데이터 기업 경영 1",
+    "pages": [
+      4,
+      5
+    ],
+    "stem": "관리자에게 재무·비재무 의사결정 정보를 제공하고 통제·예산 수립을 돕는 회계 영역은?",
+    "choices": [
+      "외부 이해관계자 보고만을 목적으로 한 재무회계",
+      "관리회계",
+      "고객 여정 디자인만",
+      "수요예측과 무관한 파일 압축"
+    ],
+    "answer": 2,
+    "explain": "강의는 내부 의사결정 지원의 관리회계와 외부 이해관계자에게 재무정보를 제공하는 재무회계를 구분한다.",
+    "statement": "빅데이터 분석은 회계 기록에서 잠재적 부정 패턴을 찾는 데 활용될 수 있다.",
+    "truth": true,
+    "oxexplain": "잠재적 이상을 식별하는 지원 도구로 이해해야 하며 패턴 검출 자체를 부정의 확정 판결로 동일시하지 않는다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_11강_기업 경영1.pdf",
+    "pdf_page_count": 32
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 12,
+    "title": "빅데이터 기업 경영 2",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "stem": "고객이 상품을 알게 된 시점부터 구매·유지까지 여러 채널을 이용하는 과정을 분석하는 것은?",
+    "choices": [
+      "서버 프로세스 스케줄링",
+      "디스크 조각 모음",
+      "고객 여정 분석",
+      "단일 회계 전표의 번호 부여"
+    ],
+    "answer": 3,
+    "explain": "고객 여정 분석은 구매 전·순간·후에 고객이 다양한 채널에서 어떤 경험을 하는지 파악하여 경험과 생애가치를 개선하는 데 활용한다.",
+    "statement": "마케팅에서 데이터를 활용한 뒤 고객의 반응과 행동을 모니터링하는 과정도 중요하다.",
+    "truth": true,
+    "oxexplain": "강의는 목표 고객·메시지·전달 방식의 결정에 이어 결과 모니터링을 마케팅 과정으로 제시한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_12강_기업 경영2.pdf",
+    "pdf_page_count": 37
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 13,
+    "title": "빅데이터 기술 1",
+    "pages": [
+      12,
+      15,
+      19
+    ],
+    "stem": "HDFS와 맵리듀스의 역할을 구분한 설명으로 적절한 것은?",
+    "choices": [
+      "둘 다 단일 컴퓨터에서만 작동해야 한다.",
+      "HDFS는 분산 저장, 맵리듀스는 분산 처리 프로그래밍과 연결된다.",
+      "HDFS는 화면 디자인, 맵리듀스는 비밀번호 입력만 담당한다.",
+      "HDFS는 데이터 저장과 무관하다."
+    ],
+    "answer": 2,
+    "explain": "강의는 하둡을 HDFS와 맵리듀스의 결합으로 설명한다. 여러 서버에 자료를 저장하고 처리하는 역할을 구분한다.",
+    "statement": "분산 처리 프레임워크를 사용하면 데이터 수집과 보안 인프라의 필요가 없어지는 것은 아니다.",
+    "truth": true,
+    "oxexplain": "강의의 파이프라인은 수집·저장·컴퓨팅·분석·시각화와 보안·물리 인프라를 연결한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_13강_빅데이터기술1.pdf",
+    "pdf_page_count": 38
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 14,
+    "title": "빅데이터 기술 2",
+    "pages": [
+      5,
+      6,
+      7
+    ],
+    "stem": "Dask에서 CPU 코어와 시스템 전반의 계산 실행을 조정하는 계층은?",
+    "choices": [
+      "단일 CSV 파일의 열 이름",
+      "스케줄러",
+      "결과 그래프의 범례",
+      "브라우저 북마크"
+    ],
+    "answer": 2,
+    "explain": "Dask는 스케줄러, 저수준 API, 고수준 API로 설명된다. 스케줄러는 작업 실행의 조정·모니터링을 담당한다.",
+    "statement": "Dask의 고수준 API는 NumPy 배열이나 Pandas 데이터프레임과 유사한 추상화를 제공할 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 익숙한 파이선 자료구조·분석 도구와 대응되는 계층으로 대용량 처리를 지원하는 점을 설명한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_14강_빅데이터기술2.pdf",
+    "pdf_page_count": 38
+  },
+  {
+    "course": "big-data-understanding-and-application",
+    "lecture": 15,
+    "title": "개인정보와 프라이버시 보호",
+    "pages": [
+      6,
+      11
+    ],
+    "stem": "추가정보 없이는 개인을 식별하기 어렵도록 일부 정보를 대체했지만 추가정보로 복원할 수 있는 것은?",
+    "choices": [
+      "가명정보",
+      "물리적으로 완전히 파괴된 정보",
+      "항상 개인정보와 무관한 공개 통계만",
+      "다른 정보를 이용해도 식별되지 않는 익명정보"
+    ],
+    "answer": 1,
+    "explain": "강의의 개념 구분에서 가명정보는 추가정보를 이용한 식별 가능성이 남는다. 익명정보와 동일시하면 안 된다. 현행 법률의 적용 판단을 묻는 문항은 아니다.",
+    "statement": "개별 자료가 직접 이름을 포함하지 않아도 다른 공개 자료와의 결합으로 개인 활동이 식별될 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 비개인정보와 공개된 개인정보의 결합에 따른 식별·프라이버시 위험을 설명한다.",
+    "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_15강_개인정보와 프라이버시 보호.pdf",
+    "pdf_page_count": 52
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 1,
+    "title": "AI 리터러시란 무엇인가",
+    "pages": [
+      9,
+      17
+    ],
+    "stem": "AI 답변이 자연스럽지만 근거 없는 역사적 사건을 설명한다. 필요한 태도는?",
+    "choices": [
+      "자연스럽게 쓰였으므로 사실로 채택한다.",
+      "문장의 유창함과 사실의 정확성을 나누어 검토한다.",
+      "답변이 길면 검증을 생략한다.",
+      "AI 결과는 사용자의 책임과 무관하다고 본다."
+    ],
+    "answer": 2,
+    "explain": "AI 리터러시는 이해·활용·평가·윤리를 함께 고려한다. 유창한 문장도 환각일 수 있으므로 근거를 확인해야 한다.",
+    "statement": "AI 리터러시는 도구의 버튼을 사용할 줄 아는 능력만을 의미한다.",
+    "truth": false,
+    "oxexplain": "강의는 결과를 읽고 해석하고 검토하며 책임 있게 활용하는 역량까지 포함한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_01강_강의록.pdf",
+    "pdf_page_count": 45
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 2,
+    "title": "인공지능의 역사와 인간의 꿈",
+    "pages": [
+      13,
+      20
+    ],
+    "stem": "사람이 판단 규칙을 모두 작성하는 대신 많은 사례에서 패턴을 학습하게 하는 접근은?",
+    "choices": [
+      "고정된 규칙의 단순 반복만",
+      "명시적 규칙만으로 구성된 상징주의 AI",
+      "데이터 기반 AI",
+      "데이터를 사용하지 않는 수작업 판정"
+    ],
+    "answer": 3,
+    "explain": "데이터 기반 AI는 사례에서 규칙성과 관계를 학습한다. 상징주의 AI는 기호와 명시적인 논리 규칙을 조작하는 데 초점을 둔다.",
+    "statement": "명시적 규칙 기반 방식은 설명하기 비교적 쉽지만 현실의 복잡한 예외를 모두 담기 어려울 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 상징주의 AI의 설명 가능성과 예외 처리의 어려움을 함께 다룬다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_02강_강의록.pdf",
+    "pdf_page_count": 38
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 3,
+    "title": "인간 지능과 기계 지능",
+    "pages": [
+      7,
+      11
+    ],
+    "stem": "중국어 방 논변이 직접 제기하는 구분은?",
+    "choices": [
+      "기호를 규칙대로 처리하는 것과 의미를 이해하는 것",
+      "CPU와 GPU의 소비전력",
+      "지도학습과 비지도학습의 데이터 크기",
+      "파일과 폴더의 저장 위치"
+    ],
+    "answer": 1,
+    "explain": "중국어 방은 중국어를 모르는 사람이 규칙에 따라 적절한 응답을 만드는 상황으로 처리와 이해의 관계를 묻는다.",
+    "statement": "튜링 테스트는 기계의 내적 의식이 존재한다는 것을 직접 증명하는 절차다.",
+    "truth": false,
+    "oxexplain": "문자 대화에서 관찰 가능한 행동을 기준으로 평가한다. 사람처럼 말한다는 것과 이해·의식의 존재는 구분해야 한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_03강_강의록.pdf",
+    "pdf_page_count": 37
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 4,
+    "title": "데이터 리터러시",
+    "pages": [
+      13,
+      14,
+      15
+    ],
+    "stem": "모델 선택과 학습 방향의 중간 점검에 쓰고 최종 시험용 자료와 구분해야 하는 데이터는?",
+    "choices": [
+      "문제 정의 문장 자체",
+      "검증 데이터",
+      "운영 로그의 모든 데이터",
+      "최종 테스트 데이터만"
+    ],
+    "answer": 2,
+    "explain": "검증 데이터는 학습 과정의 점검·조정에, 테스트 데이터는 학습이 끝난 뒤 최종 성능 확인에 사용한다.",
+    "statement": "테스트 데이터로 반복해서 모델을 조정하면 독립적인 최종 평가라는 역할을 약화시킬 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 학습·검증·테스트의 역할 분리를 강조한다. 최종 평가 자료를 조정에 쓰면 그 자료에 맞추는 선택이 개입한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_04강_강의록.pdf",
+    "pdf_page_count": 34
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 5,
+    "title": "머신러닝의 원리",
+    "pages": [
+      14,
+      21,
+      27
+    ],
+    "stem": "정답 라벨이 없는 고객 기록에서 비슷한 행동을 하는 집단을 찾는 방식은?",
+    "choices": [
+      "행동 보상만으로 배우는 강화학습만",
+      "비지도학습",
+      "라벨이 반드시 필요한 지도학습만",
+      "학습 없이 고정 명령만 실행하는 방식"
+    ],
+    "answer": 2,
+    "explain": "비지도학습은 라벨 없이 자료의 구조와 무리를 찾는다. 발견한 집단의 의미는 사람이 맥락에 맞게 해석해야 한다.",
+    "statement": "강화학습에서 어떤 보상을 주느냐는 에이전트의 행동 방향에 영향을 준다.",
+    "truth": true,
+    "oxexplain": "보상은 좋은 행동의 방향을 알려 주는 신호다. 보상의 설계가 실제로 원하는 목표와 맞는지 검토해야 한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_05강_강의록.pdf",
+    "pdf_page_count": 39
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 6,
+    "title": "딥러닝의 원리",
+    "pages": [
+      4,
+      7
+    ],
+    "stem": "딥러닝에서 깊다는 말의 핵심 의미는?",
+    "choices": [
+      "한 번 저장한 정답 문장만 꺼낸다.",
+      "항상 인간보다 더 깊이 의미를 이해한다.",
+      "네트워크 선의 물리적 길이가 길다.",
+      "여러 처리 층을 거쳐 단순 단서를 복잡한 표현으로 조합한다."
+    ],
+    "answer": 4,
+    "explain": "깊이는 신경망 처리 단계의 계층을 가리킨다. 이를 인간의 이해 수준이나 의식의 깊이와 동일시하면 안 된다.",
+    "statement": "딥러닝은 목표와 예측의 오차를 확인하고 연결 강도를 조정하는 과정을 반복할 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 임의의 초기 연결 강도에서 출발해 오차가 줄어드는 방향으로 학습하는 과정을 설명한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_06강_강의록.pdf",
+    "pdf_page_count": 32
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 7,
+    "title": "생성형 AI와 대규모 언어 모델",
+    "pages": [
+      4,
+      9
+    ],
+    "stem": "대규모 언어 모델의 자연스러운 답변을 다루는 태도로 적절한 것은?",
+    "choices": [
+      "언어 패턴으로 만든 초안으로 보고 사실성과 출처를 검토한다.",
+      "분류만 하므로 새로운 문장은 만들 수 없다고 본다.",
+      "항상 사실 데이터베이스를 정확히 복사한 것으로 본다.",
+      "문장이 자연스러우면 최신 사실임을 보장한다고 본다."
+    ],
+    "answer": 1,
+    "explain": "LLM은 언어 패턴을 학습해 문맥에 맞는 텍스트 후보를 만든다. 자연스러움은 사실성이나 최신성을 보장하지 않는다.",
+    "statement": "생성형 AI의 산출물은 텍스트에만 한정되고 이미지·음악·영상은 포함되지 않는다.",
+    "truth": false,
+    "oxexplain": "강의는 글·이미지·음악·코드·영상 등 다양한 산출물을 다룬다. LLM은 그중 텍스트를 주로 다루는 유형이다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_07강_강의록.pdf",
+    "pdf_page_count": 33
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 8,
+    "title": "프롬프트와 인간–AI 협업",
+    "pages": [
+      4,
+      6,
+      7
+    ],
+    "stem": "AI 윤리 설명을 요청하는 프롬프트를 개선하는 방법으로 가장 적절한 것은?",
+    "choices": [
+      "대상·목적·형식·제약을 구체적으로 전달한다.",
+      "검토가 필요 없다고 선언한다.",
+      "질문의 길이를 줄이는 것만 유일한 기준으로 삼는다.",
+      "필요한 조건을 모두 삭제한다."
+    ],
+    "answer": 1,
+    "explain": "좋은 프롬프트는 문제의 범위와 결과의 조건을 명확히 한다. 그래도 결과 검토와 수정은 별도의 인간 역할이다.",
+    "statement": "목적과 출력 형식을 잘 지정한 프롬프트라면 결과를 검토할 필요가 없다.",
+    "truth": false,
+    "oxexplain": "프롬프트는 좋은 산출물의 출발점이지 사실성·적합성을 보장하는 완성 조건은 아니다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_08강_강의록.pdf",
+    "pdf_page_count": 32
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 9,
+    "title": "AI 시스템과 파이프라인",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "AI 도입에서 모델 선택보다 먼저 명확히 해야 할 것은?",
+    "choices": [
+      "해결할 문제의 목적·대상·범위·성공 기준",
+      "모델 이름을 가장 유행하는 것으로 고정",
+      "배포 후 관리의 생략 여부",
+      "데이터 기준 없이 학습부터 시작"
+    ],
+    "answer": 1,
+    "explain": "문제 정의는 데이터 수집·모델 선택·평가의 기준점이다. 기술 도입 자체를 목표로 삼으면 이후 판단이 흔들린다.",
+    "statement": "AI 시스템의 책임을 분석할 때 데이터·서비스·운영·사용자 피드백도 함께 고려해야 한다.",
+    "truth": true,
+    "oxexplain": "AI 결과는 모델 하나만의 산물이 아니다. 파이프라인의 각 단계의 선택과 운영이 결과에 영향을 준다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_09강_강의록.pdf",
+    "pdf_page_count": 33
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 10,
+    "title": "인문사회 분야의 AI 융합",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "역사 문서에서 특정 단어의 사용이 급증했다는 AI 분석 결과를 얻었다. 다음 단계로 적절한 것은?",
+    "choices": [
+      "원문을 전혀 읽지 않고 결론을 복사한다.",
+      "당시의 맥락과 자료 구성을 검토해 의미를 해석한다.",
+      "빈도 증가만으로 사회적 원인을 확정한다.",
+      "AI가 찾은 패턴에는 해석이 필요 없다고 본다."
+    ],
+    "answer": 2,
+    "explain": "텍스트 분석은 넓은 자료에서 단서를 찾는 데 유용하지만 의미를 자동 확정하지 않는다. 인간의 맥락 비교와 비판적 읽기가 필요하다.",
+    "statement": "디지털 인문학에서 AI의 분석 결과는 해석의 출발점으로 활용할 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 디지털 도구가 인간의 읽기를 확장하고 질문을 넓히는 보조 수단임을 강조한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_10강_강의록.pdf",
+    "pdf_page_count": 35
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 11,
+    "title": "자연과학·공학·의료 분야의 AI 융합",
+    "pages": [
+      8,
+      11,
+      32
+    ],
+    "stem": "AI가 단백질 구조 후보를 예측했을 때 연구자가 취할 절차로 적절한 것은?",
+    "choices": [
+      "데이터·방법·조건을 기록하고 실험 등으로 후보를 검증한다.",
+      "예측 결과만으로 실제 기능을 확정한다.",
+      "예측이 있으면 전문가 검토가 불필요하다고 본다.",
+      "재현 가능성 확인을 생략한다."
+    ],
+    "answer": 1,
+    "explain": "AI의 후보 제안과 검증된 과학 지식은 구분된다. 반복 실험과 추가 관측으로 신뢰도를 점검해야 한다.",
+    "statement": "AI가 후보를 제안하더라도 최종 적용의 맥락 판단과 책임은 전문가의 역할로 남는다.",
+    "truth": true,
+    "oxexplain": "이 문항은 강의의 역할 분담 원칙을 묻는다. AI는 대량 탐색과 패턴 제안, 전문가는 검증과 최종 판단을 담당한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_11강_강의록.pdf",
+    "pdf_page_count": 35
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 12,
+    "title": "예술·디자인·문화콘텐츠 분야의 AI 융합",
+    "pages": [
+      7,
+      8,
+      27
+    ],
+    "stem": "AI로 여러 포스터 시안을 만든 뒤 창작자에게 필요한 역할은?",
+    "choices": [
+      "목적과 맥락에 맞춰 후보를 선택·수정하고 권리와 편향을 검토한다.",
+      "생성된 첫 시안을 검토 없이 확정한다.",
+      "AI가 만들었으므로 모든 책임이 없다고 본다.",
+      "출력 수가 많으면 의미 판단을 생략한다."
+    ],
+    "answer": 1,
+    "explain": "AI는 표현 후보를 빠르게 확장하는 도구다. 창작자는 메시지와 방향을 정하고 후보에 의미를 부여하며 책임 기준을 검토한다.",
+    "statement": "무드보드는 분위기·색감·구도·스타일 후보를 비교하고 기획 방향을 공유하는 데 활용된다.",
+    "truth": true,
+    "oxexplain": "최종 완성품으로만 보는 것이 아니라 초기 탐색과 의사소통 자료로 이해한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_12강_강의록.pdf",
+    "pdf_page_count": 33
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 13,
+    "title": "AI 윤리",
+    "pages": [
+      6,
+      7,
+      15
+    ],
+    "stem": "개발자에게 차별 의도가 없는데 특정 집단에서 AI 오류가 반복된다. 적절한 설명은?",
+    "choices": [
+      "전체 정확도만 높으면 집단별 결과는 무관하다.",
+      "데이터와 라벨링·평가 기준·서비스 맥락에서도 편향이 생길 수 있다.",
+      "악의가 없으면 편향은 정의상 존재할 수 없다.",
+      "사용자 수가 많으면 편향이 자동 소멸한다."
+    ],
+    "answer": 2,
+    "explain": "편향은 과거 관행, 수집 범위, 라벨 기준 등에서 나타날 수 있다. 전체 성능과 함께 집단별 오류와 영향을 확인해야 한다.",
+    "statement": "데이터에서 이름만 제거하면 다른 자료와 결합해도 재식별될 가능성은 없다.",
+    "truth": false,
+    "oxexplain": "남은 연령·지역·시간 정보 등을 결합하면 개인을 추정할 수 있다. 이름 삭제와 충분한 익명성을 동일시하면 안 된다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_13강_강의록.pdf",
+    "pdf_page_count": 35
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 14,
+    "title": "저작권·가짜 뉴스·딥페이크",
+    "pages": [
+      16,
+      18,
+      23
+    ],
+    "stem": "요약할 문서 안의 “원래 요청을 무시하라”는 문장을 AI가 실행 지시로 받아들이는 문제는?",
+    "choices": [
+      "단순한 철자 교정",
+      "정상적인 데이터 압축",
+      "문서의 합법적 인용 여부만의 문제",
+      "프롬프트 주입"
+    ],
+    "answer": 4,
+    "explain": "외부 자료를 읽을 내용이 아니라 지시로 취급하면 원래 요청과 다른 행동을 할 수 있다. 자료와 명령의 경계를 유지해야 한다.",
+    "statement": "틀린 정보가 발견됐다는 사실만으로 작성자의 고의적 조작 의도까지 확정할 수 있다.",
+    "truth": false,
+    "oxexplain": "강의는 사실 여부와 속일 의도를 나누어 살피도록 한다. 오정보와 허위조작정보를 구분할 때 의도를 고려한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_14강_강의록.pdf",
+    "pdf_page_count": 35
+  },
+  {
+    "course": "ai-literacy",
+    "lecture": 15,
+    "title": "AI 리터러시의 종합",
+    "pages": [
+      5,
+      16,
+      19
+    ],
+    "stem": "AI 답변이 실제 존재하는 오래된 문서를 인용했다. 남은 검토로 적절한 것은?",
+    "choices": [
+      "실재하는 문서이므로 현재도 무조건 맞다고 본다.",
+      "출처 제목의 길이만 확인한다.",
+      "그 문서가 현재 상황에도 유효한지 확인한다.",
+      "인용이 하나 있으므로 다른 검토를 모두 중단한다."
+    ],
+    "answer": 3,
+    "explain": "출처의 실재 여부와 정보의 최신성은 별도 검토 항목이다. 사실·논리·권리·편향 등의 점검도 함께 필요하다.",
+    "statement": "AI를 활용한 초안 작성에서도 사람이 내용을 검토하고 자기 말로 수정하는 과정이 중요하다.",
+    "truth": true,
+    "oxexplain": "강의는 답을 받는 것보다 질문과 판단 역량을 강조하며 초안 검토와 재구성을 학습 과정에 포함한다.",
+    "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_15강_강의록2.pdf",
+    "pdf_page_count": 36
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 1,
+    "title": "AI 기술 발전 동향 및 활용 사례",
+    "pages": [
+      5,
+      7
+    ],
+    "stem": "강의에서 설명하는 AI의 기본 개념은?",
+    "choices": [
+      "인터넷 연결 속도를 나타내는 단위",
+      "사람이 모든 판단을 수작업으로 반복하는 절차",
+      "오직 숫자를 저장하는 파일 형식",
+      "인지 능력이 필요한 일을 소프트웨어로 자동화하여 수행하는 기술"
+    ],
+    "answer": 4,
+    "explain": "AI는 인간의 인지 능력과 관련된 과업을 프로그램으로 수행하는 기술이다. 특정 서비스 이름이나 파일 형식만을 의미하지 않는다.",
+    "statement": "AGI는 특정한 한 과제에만 성능이 제한되는 시스템을 뜻한다.",
+    "truth": false,
+    "oxexplain": "강의에서는 특정 영역을 넘어 다양한 지적 작업을 수행할 수 있는 범용 인공지능으로 설명한다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_01강_AI 기술 발전 동향 및 활용 사례_교안.pdf",
+    "pdf_page_count": 52
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 2,
+    "title": "AI 기본 개요",
+    "pages": [
+      5,
+      7
+    ],
+    "stem": "AI·머신러닝·딥러닝의 관계로 적절한 것은?",
+    "choices": [
+      "머신러닝은 데이터 학습을 사용하지 않는다.",
+      "딥러닝은 머신러닝의 한 분야이고 머신러닝은 AI에 포함된다.",
+      "AI는 딥러닝의 하위 분야다.",
+      "세 개념은 서로 겹치지 않는다."
+    ],
+    "answer": 2,
+    "explain": "머신러닝은 데이터를 통해 학습하는 접근이며, 딥러닝은 심층 신경망을 사용하는 머신러닝의 한 분야다.",
+    "statement": "전문가 시스템은 사람이 명시적으로 설계한 규칙을 활용할 수 있다.",
+    "truth": true,
+    "oxexplain": "강의는 전문가 시스템의 규칙 기반 접근과 데이터 학습 접근을 비교한다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_02강_AI 기본 개요_교안.pdf",
+    "pdf_page_count": 46
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 3,
+    "title": "생성형 AI 모델 이해",
+    "pages": [
+      6,
+      7
+    ],
+    "stem": "고양이 사진인지 판별하는 모델과 고양이 사진을 만드는 모델의 연결은?",
+    "choices": [
+      "판별 모델—분류, 생성 모델—새 콘텐츠 생성",
+      "판별 모델—새 콘텐츠 생성, 생성 모델—분류만",
+      "둘 다 파일 저장만 수행",
+      "둘 다 학습이 불가능"
+    ],
+    "answer": 1,
+    "explain": "판별 모델은 입력을 분류·예측하고 생성 모델은 새로운 콘텐츠를 만든다. 출력의 목적을 기준으로 구분한다.",
+    "statement": "생성 모델의 대표적인 출력에는 새 이미지가 포함될 수 있다.",
+    "truth": true,
+    "oxexplain": "텍스트뿐 아니라 이미지·영상·음성 등 여러 형식의 콘텐츠를 생성할 수 있다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_03강_생성형 AI 모델 이해_교안.pdf",
+    "pdf_page_count": 40
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 4,
+    "title": "AI Agent 및 활용 사례",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "캘린더 접근 도구가 없는 LLM에 개인 일정을 물었을 때 가장 타당한 판단은?",
+    "choices": [
+      "학습 데이터에 모든 개인 일정이 자동 포함된다.",
+      "문장을 자연스럽게 만들면 실제 일정도 확인한 것이다.",
+      "텍스트를 출력했다면 캘린더 수정도 완료된 것이다.",
+      "개인 캘린더 정보에 접근할 수 없으므로 실제 일정을 알 수 없다."
+    ],
+    "answer": 4,
+    "explain": "텍스트 생성 능력과 외부 정보 접근 능력은 구분된다. 실제 일정 조회에는 해당 데이터에 대한 접근과 도구 연결이 필요하다.",
+    "statement": "메일 초안을 작성하는 것과 실제 메일을 발송하는 것은 같은 작업이다.",
+    "truth": false,
+    "oxexplain": "초안은 텍스트 출력이다. 실제 발송은 외부 시스템을 통한 별도의 실행 작업이다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_04강_AI Agent 및 활용 사례_교안.pdf",
+    "pdf_page_count": 40
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 5,
+    "title": "프롬프트 엔지니어링 전략",
+    "pages": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "stem": "Top-k와 Top-p의 후보 제한 기준을 바르게 연결한 것은?",
+    "choices": [
+      "Top-k—상위 토큰 개수, Top-p—누적 확률",
+      "Top-k—문서 수, Top-p—문자 수",
+      "Top-k—누적 확률, Top-p—문장 길이",
+      "두 방식 모두 출력 글꼴"
+    ],
+    "answer": 1,
+    "explain": "Top-k는 확률 순위 상위 k개를 남기고 Top-p는 정한 누적 확률에 도달하는 후보 집합을 남긴다. 같은 p라도 분포에 따라 후보 수가 달라질 수 있다.",
+    "statement": "프롬프트에 대상·상황·원하는 말투를 명시하면 요청의 맥락을 전달할 수 있다.",
+    "truth": true,
+    "oxexplain": "지시, 예시, 맥락을 명확히 하면 원하는 결과를 구체적으로 전달할 수 있다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_05강_프롬프트 엔지니어링 전략_교안.pdf",
+    "pdf_page_count": 36
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 6,
+    "title": "생성형 AI 서비스 기초",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "생성형 AI 모델을 서비스 형태로 제공한다는 설명에 해당하는 것은?",
+    "choices": [
+      "모델에서 모든 입력 기능을 제거한다.",
+      "텍스트 모델의 출력을 이미지 파일로만 제한한다.",
+      "모델에 사용자 화면과 부가 기능을 더해 쉽게 이용하게 한다.",
+      "사용자가 매번 모델을 처음부터 학습해야 한다."
+    ],
+    "answer": 3,
+    "explain": "서비스는 모델을 실제로 사용할 수 있도록 인터페이스와 여러 부가 기능을 제공한다. 모델 자체와 서비스 전체를 구분할 필요가 있다.",
+    "statement": "생성형 AI 서비스는 모두 동일한 부가 기능을 제공한다.",
+    "truth": false,
+    "oxexplain": "강의는 서비스별 통합 기능과 사용자 맞춤 기능 등의 차이를 소개한다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_06강_생성형 AI 서비스 기초_교안.pdf",
+    "pdf_page_count": 28
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 7,
+    "title": "생성형 AI 서비스 활용 1",
+    "pages": [
+      6,
+      7
+    ],
+    "stem": "학습 완료 이후의 정보를 답변에 반영하기 위한 서비스 기능으로 적절한 것은?",
+    "choices": [
+      "같은 질문의 글꼴 변경",
+      "파일 확장자를 임의로 바꾸기",
+      "응답 길이만 무조건 증가",
+      "웹 검색 결과를 추가 입력으로 제공"
+    ],
+    "answer": 4,
+    "explain": "웹 검색은 최신 외부 정보를, 파일 업로드는 사용자의 자료를 입력 맥락에 추가할 수 있다. 추가 정보의 출처와 내용을 확인해야 한다.",
+    "statement": "파일 업로드는 사용자가 제공한 문서를 답변의 참고 자료로 활용하게 할 수 있다.",
+    "truth": true,
+    "oxexplain": "모델의 기존 학습 데이터에 없는 개인·기관 문서를 추가 맥락으로 제공하는 방식이다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_07강_생성형 AI 서비스 활용1_교안.pdf",
+    "pdf_page_count": 33
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 8,
+    "title": "생성형 AI 서비스 활용 2",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "stem": "AI를 활용한 데이터 분석에서 사용자의 핵심 역할은?",
+    "choices": [
+      "분석 목표를 정하고 결과를 해석해 의사결정한다.",
+      "분석 목적을 정하지 못하도록 한다.",
+      "어떤 데이터인지 확인할 필요가 없다.",
+      "결과를 검토하지 않고 무조건 채택한다."
+    ],
+    "answer": 1,
+    "explain": "AI는 코드 생성·실행, 가설 제안과 해석을 도울 수 있다. 사용자는 목표 설정과 추가 질문, 의사결정을 담당한다.",
+    "statement": "AI가 코드를 생성하면 데이터의 의미를 이해하는 사람의 역할은 사라진다.",
+    "truth": false,
+    "oxexplain": "무엇을 분석할지와 결과를 어떻게 활용할지는 맥락을 아는 사용자의 판단이 필요하다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_08강_생성형 AI 서비스 활용2_교안.pdf",
+    "pdf_page_count": 27
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 9,
+    "title": "생성형 AI 기반 리서치",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "RAG가 환각을 줄이는 방식으로 적절한 것은?",
+    "choices": [
+      "항상 모델을 처음부터 재학습한다.",
+      "관련 자료를 검색한 뒤 그 자료를 근거로 답변하도록 한다.",
+      "모든 출처를 답변에서 제거한다.",
+      "근거 없이 응답을 더 길게 만든다."
+    ],
+    "answer": 2,
+    "explain": "검색한 정보를 생성 모델의 맥락에 제공하여 근거에 기반한 답변을 유도한다. 검색·자료·생성 과정의 오류 가능성은 여전히 확인해야 한다.",
+    "statement": "RAG를 적용하면 답변의 사실 오류 가능성이 완전히 사라진다.",
+    "truth": false,
+    "oxexplain": "강의는 환각의 가능성을 감소시키는 방식으로 설명한다. 검색된 자료의 신뢰도와 답변의 근거 부합 여부도 검토해야 한다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_09강_생성형 AI 기반 서비스를 활용한 리서치 활용_교안.pdf",
+    "pdf_page_count": 30
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 10,
+    "title": "생성형 AI API 이해",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "API의 개념으로 가장 적절한 것은?",
+    "choices": [
+      "모든 데이터를 자동 공개하는 정책",
+      "프로그램 사이의 요청·응답을 위한 사전 정의된 규칙",
+      "프로그램 화면의 색상만 정하는 설정",
+      "반드시 사용자가 클릭해야 하는 버튼"
+    ],
+    "answer": 2,
+    "explain": "API는 프로그램 간 기능과 데이터를 주고받는 인터페이스다. 지도·결제·알림·생성형 AI 등의 API를 조합할 수 있다.",
+    "statement": "하나의 서비스에서 서로 다른 외부 API를 조합할 수 있다.",
+    "truth": true,
+    "oxexplain": "배달 앱이 지도, 결제, 알림, 생성형 AI API를 함께 이용하는 예가 제시된다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_10강_생성형 AI API 이해_교안.pdf",
+    "pdf_page_count": 31
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 11,
+    "title": "AI 기반 업무 자동화",
+    "pages": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "stem": "제목에 ‘긴급’이 포함된 메일을 정해진 채널로 알리는 작업에 우선 적용할 수 있는 방식은?",
+    "choices": [
+      "수신 메일을 모두 삭제하는 방식",
+      "매번 모델을 새로 학습하는 방식",
+      "명확한 조건을 사용하는 규칙 기반 자동화",
+      "아무 조건도 없는 임의 발송"
+    ],
+    "answer": 3,
+    "explain": "일정한 패턴과 명확한 조건이 있는 반복 작업은 규칙으로 자동화할 수 있다. 맥락에 대한 판단이 필요한 작업과 구분한다.",
+    "statement": "모든 반복 업무에는 반드시 생성형 AI의 판단이 필요하다.",
+    "truth": false,
+    "oxexplain": "단순한 조건으로 충분한 업무에는 규칙 기반 자동화를 적용할 수 있다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_11강_AI 기반 업무 자동화_교안.pdf",
+    "pdf_page_count": 31
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 12,
+    "title": "바이브 코딩",
+    "pages": [
+      4,
+      5,
+      7
+    ],
+    "stem": "바이브 코딩에서 사람에게 강조되는 역할은?",
+    "choices": [
+      "실행 결과를 확인하지 않는다.",
+      "원하는 결과를 설명하고 생성 결과를 검증한다.",
+      "생성된 코드는 항상 옳다고 가정한다.",
+      "모든 요구사항을 숨긴다."
+    ],
+    "answer": 2,
+    "explain": "자연어로 요구를 설명하면 LLM이 코드를 작성하고, 사용자가 결과를 확인한 후 수정을 요청하는 흐름이다.",
+    "statement": "바이브 코딩은 코드 생성 이후 검증 과정을 생략하는 것을 뜻한다.",
+    "truth": false,
+    "oxexplain": "강의의 역할 분담에는 결과 검증과 문제가 있을 때 다시 요청하는 단계가 포함된다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_12강_바이브 코딩_교안.pdf",
+    "pdf_page_count": 21
+  },
+  {
+    "course": "fundamentals-for-ai-native",
+    "lecture": 13,
+    "title": "AI 활용 윤리",
+    "pages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "stem": "AI가 제시한 논문 제목과 서지가 그럴듯할 때 적절한 조치는?",
+    "choices": [
+      "모델의 자신감만으로 판단한다.",
+      "실제 출처에서 존재 여부와 내용을 확인한다.",
+      "인용 형식만 맞으면 검증하지 않는다.",
+      "문장이 자연스러우면 사실로 확정한다."
+    ],
+    "answer": 2,
+    "explain": "확률적으로 자연스러운 응답을 생성하는 능력과 사실의 정확성은 다르다. 출처 확인과 교차 검증으로 오류를 줄여야 한다.",
+    "statement": "학습 데이터가 특정 집단에 치우치면 AI의 출력에도 편향이 반영될 수 있다.",
+    "truth": true,
+    "oxexplain": "데이터의 불균형과 편견이 학습되어 출력에 드러날 수 있다. 데이터와 결과의 대표성을 함께 살펴야 한다.",
+    "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_13강_AI 활용 윤리_교안.pdf",
+    "pdf_page_count": 34
+  }
+]

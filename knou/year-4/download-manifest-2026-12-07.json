@@ -1,0 +1,1454 @@
+{
+  "checked_date": "2026-12-07",
+  "source_site": "https://ucampus.knou.ac.kr/",
+  "semester_on_site": "2026년 2학기",
+  "existing_folder_preserved": "semester-1",
+  "existing_files": {
+    "semester-1/README.md": "c6412cd41b418e1371a763110efd76072c0c5fda0394458880d521429ccb3bd5",
+    "semester-1/big-data-understanding-and-application/lecture-04.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-14.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-10.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-01.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-11.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-05.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-15.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-08.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-09.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-02.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-12.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-06.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-07.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-03.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/big-data-understanding-and-application/lecture-13.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-04.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-14.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-10.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-01.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-11.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-05.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-15.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-08.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-09.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-02.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-12.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-06.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-07.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-03.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/deep-learning/lecture-13.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-04.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-14.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-10.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-01.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-11.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-05.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-15.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-08.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-09.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-02.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-12.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-06.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-07.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-03.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/cloud-computing/lecture-13.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/business-strategy/lecture-04.md": "bc1d969b1c0b22bb777aadffa343cb71e67dc215ba08bdb3c193ff259f04a4e2",
+    "semester-1/business-strategy/lecture-14.md": "d37cf82b493935c221b379c329cdaac390391a3758a1d9397929f28440aa655c",
+    "semester-1/business-strategy/lecture-10.md": "621eb025b8633f9311b9f73981475ee0468e36fa8686c2370fca6b7103178c52",
+    "semester-1/business-strategy/lecture-01.md": "dee0c3ede31fbe635cca7c39b74cf7580e681fa433c0ad69ee68024102133d66",
+    "semester-1/business-strategy/lecture-11.md": "cee793413575d5821e9252f73bd7abcf7083b610ba810dc16f05051cc3281c72",
+    "semester-1/business-strategy/lecture-05.md": "d84105fa182b7cc093bfc29754fba696f0f2c406ab3a4889836b6d4311fa765e",
+    "semester-1/business-strategy/lecture-15.md": "8358a1e1c38937f64e015cfd2e3588c96cebc9a1aa097ddff699300a37202045",
+    "semester-1/business-strategy/lecture-08.md": "9ae0bd6fc6de882efca715b523c1b5b2916d496cdfbdb62818d89ba1b141088a",
+    "semester-1/business-strategy/lecture-09.md": "eead0fff6ac09731772ff6769085a3f859ad8885dc0216f2cf3ae894633bcf8c",
+    "semester-1/business-strategy/lecture-02.md": "08933b3dad75ce298cb2696e93d662501b25e843f3c8a9f8fc2aec57843e85be",
+    "semester-1/business-strategy/lecture-12.md": "9cde48c22cbc3ff4f6e844ac777a15c4492cbf60f5bf9d2052302a45d81fc4bd",
+    "semester-1/business-strategy/lecture-06.md": "df767f60a38fb02082214e40415083dc95f7902506e3905fc4efd075e6a4985f",
+    "semester-1/business-strategy/lecture-07.md": "19c13701df664499875b3b328b7e34cd243527e0059c86cf632e7de7d1e9e35d",
+    "semester-1/business-strategy/lecture-03.md": "faadbdf1e43d5b947494d695b2efca0c9e238e392deedaa136ee002d483564f0",
+    "semester-1/business-strategy/lecture-13.md": "b6b59d30aca9cbe4cdf7552a59c45cc4d5aaab372f234686ace07c1de707bf90",
+    "semester-1/compiler-construction/lecture-04.md": "f28b70744f49dcf76c258a24666199e39117fdf7b688b62f2c221250bf3e1302",
+    "semester-1/compiler-construction/lecture-14.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/compiler-construction/lecture-02-examples.md": "d2838529d6bedaf0548a7dd7c4b287bf0856fa738d09e6314ae330d046023026",
+    "semester-1/compiler-construction/lecture-10.md": "4f6f04c51ccc8ed66a46b446b91d4fb7924c249ee8e578969eb3c89831abc3bc",
+    "semester-1/compiler-construction/lecture-01.md": "a3f9eaeacbfaaf869b5d6a6dab86763ea0c9f06fc0664f2034ba9cc1beeae1f6",
+    "semester-1/compiler-construction/lecture-11.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/compiler-construction/lecture-05.md": "7e21e42f762d72794eebbf186b7f5ca7ce7010073cc52d0886b6a1c4c1b9e572",
+    "semester-1/compiler-construction/lecture-15.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/compiler-construction/lecture-08.md": "dd5e3240c997e99b9e66cacfe30263a30ea906f5307925c4716e8da31f472e95",
+    "semester-1/compiler-construction/lecture-09.md": "efe8676f357b06ee22c26321d57374e240d41b2883b516c8ac9e45480328295e",
+    "semester-1/compiler-construction/lecture-02.md": "b39f3611ff796631609bc9375ccb72c641c01c9dbf8714c63a21776b870ff870",
+    "semester-1/compiler-construction/lecture-12.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/compiler-construction/lecture-06.md": "b456e5a5fc9372793ceeb7efb2a3ff3bea682300fe6a0ffcc36127e65d7979b6",
+    "semester-1/compiler-construction/lecture-07.md": "9f5db0fe9c0c6ecc9184a8afd0ab2cf69165b67a61fb688870614253d857b300",
+    "semester-1/compiler-construction/lecture-03.md": "84079f0c2fa701f456fdb11394738375ed0f0e248bea79daacf2ca2863835da2",
+    "semester-1/compiler-construction/lecture-13.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-04.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-14.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-10.md": "fb7643cfba6c0b2627e9d83621458b31f5062b0ee29aad304bb3d297b5231c4b",
+    "semester-1/fundamentals-for-ai-native/lecture-01.md": "f2f3f451c5355060cdc75f59961825684977fb3173d2a947d0f7f4003f32b5c0",
+    "semester-1/fundamentals-for-ai-native/lecture-11.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-05.md": "2459a3bb67577b1d225a37af80901e575e346c6e002f803760bf1ed84d50455e",
+    "semester-1/fundamentals-for-ai-native/lecture-15.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-08.md": "d7a9e1dcf677ddf79330d1d37fd6c34ff4b2e84bcfe5df23477296396f46e595",
+    "semester-1/fundamentals-for-ai-native/lecture-09.md": "eb9e8664b36324057ec77e4343e439f05953139698d40f5133fe1b51c9d58ab2",
+    "semester-1/fundamentals-for-ai-native/lecture-02.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-12.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-06.md": "e008dc0715b2cb21c8cf308e04fe1d3356aa1f69f9a2f46975de99aa20e92e6a",
+    "semester-1/fundamentals-for-ai-native/lecture-07.md": "3d3762b95a173c992402702607a4b4408f165ed6ba199e3b21cebeb15aca976d",
+    "semester-1/fundamentals-for-ai-native/lecture-03.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/fundamentals-for-ai-native/lecture-13.md": "c6c9bdde7c0b16440ca31a629fd3f657612a1893ce877089a4912fe057bb1a44",
+    "semester-1/ai-literacy/lecture-04.md": "5eed0eb2e19d723678b4193155dffed5d4b694ef6cd52f1e4d10fbef480a199b",
+    "semester-1/ai-literacy/lecture-14.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/ai-literacy/lecture-10.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/ai-literacy/lecture-01.md": "6963b51a24f6da425ddfb72c9c6bb8a2aa8685015b96b1dac792bb65324ff5c3",
+    "semester-1/ai-literacy/lecture-11.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/ai-literacy/lecture-05.md": "95c8a92151634dc3e8552170391d85e7eaf935dac038341ca8498df0be545868",
+    "semester-1/ai-literacy/lecture-15.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/ai-literacy/lecture-08.md": "e44139e998de44461e81f1913ae47d63e688b9895522885fc97fc271086ac922",
+    "semester-1/ai-literacy/lecture-09.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/ai-literacy/lecture-02.md": "aafabaabfabc0cbe771897df9b8da9e0e3ec0f84462e7d9401f8c5cb3a4c1a47",
+    "semester-1/ai-literacy/lecture-12.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semester-1/ai-literacy/lecture-06.md": "f24d8150d126a2e23c953d30b4de4ccd9c5016ed6910ce00bdb3b87e692e77dc",
+    "semester-1/ai-literacy/lecture-07.md": "3289a2d7b221095fcdd053fc8b87c644b0f0de81aba37bccd2bffd020844966d",
+    "semester-1/ai-literacy/lecture-03.md": "30cee6d9261132984de6f39c1ff28fa65bf79b0fae08820f6685ba36db07fb5d",
+    "semester-1/ai-literacy/lecture-13.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "counts": {
+    "AI리터러시": 30,
+    "경영전략론": 15,
+    "딥러닝": 30,
+    "AI네이티브가되기위한기초소양": 13,
+    "클라우드컴퓨팅": 13,
+    "컴파일러구성": 30,
+    "빅데이터의이해와활용": 15
+  },
+  "new_downloads": 51,
+  "reused_downloads": 95,
+  "duplicates_with_existing": [],
+  "identical_materials": [],
+  "unavailable": [
+    {
+      "course": "클라우드컴퓨팅",
+      "lectures": [
+        14,
+        15
+      ],
+      "reason": "강의자료 분류 전체 2페이지에서 1~13강만 게시됨"
+    }
+  ],
+  "files": [
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/1강_교안.pdf",
+      "original_name": "1강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_01강_AI 기술 발전 동향 및 활용 사례_교안.pdf",
+      "sha256": "022e3828460a71db710fe8add4d4aa27cec642de246a3ae36b8e8bbe251496fe",
+      "bytes": 4183245
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/2강_교안.pdf",
+      "original_name": "2강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_02강_AI 기본 개요_교안.pdf",
+      "sha256": "9c7f79c7daf9d96f7f100cddf6c26ae0e011213c4aa5fd90ba83a961cee066f3",
+      "bytes": 3743732
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/3강_교안.pdf",
+      "original_name": "3강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_03강_생성형 AI 모델 이해_교안.pdf",
+      "sha256": "475911779c2b9ee394065ac7f561e068df1675f890177b3a8405599a5978ad3f",
+      "bytes": 2965118
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/4강_교안.pdf",
+      "original_name": "4강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_04강_AI Agent 및 활용 사례_교안.pdf",
+      "sha256": "aa9b7046b3bad0a7c95a49e3ca9816acd428be0ea1266dbf5f9d70bb3466330a",
+      "bytes": 3142459
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/5강_교안.pdf",
+      "original_name": "5강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_05강_프롬프트 엔지니어링 전략_교안.pdf",
+      "sha256": "a2aadf05ce63d9dadae089ddd5226fbdb796850e62df97d22ecede791b110e20",
+      "bytes": 18410580
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/6강_교안.pdf",
+      "original_name": "6강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_06강_생성형 AI 서비스 기초_교안.pdf",
+      "sha256": "fb491ad649222704c61db1af60676ae1430dac772a455511b80008aedb3e9e7d",
+      "bytes": 1683107
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/7강_교안.pdf",
+      "original_name": "7강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_07강_생성형 AI 서비스 활용1_교안.pdf",
+      "sha256": "6bbebd23839e643fd0c27076e9ec9290fcbb92ab533b5e21d8439fd54d21f50d",
+      "bytes": 2287102
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/8강_교안.pdf",
+      "original_name": "8강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_08강_생성형 AI 서비스 활용2_교안.pdf",
+      "sha256": "2948dbf128683a4dddc23deddb2735082cc396887af2bf313219703a0537b5b9",
+      "bytes": 1927774
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/9강_교안.pdf",
+      "original_name": "9강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_09강_생성형 AI 기반 서비스를 활용한 리서치 활용_교안.pdf",
+      "sha256": "dfe13b4fde95d661cd092fba7b44378290fe7fcd042e1a73fc73cc3209f939a6",
+      "bytes": 2200721
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/10강_교안.pdf",
+      "original_name": "10강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_10강_생성형 AI API 이해_교안.pdf",
+      "sha256": "3663d7450e92f14026e5e5062d16a5065372af7ae8d091f541752172c9f0060c",
+      "bytes": 2139158
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/11강_교안.pdf",
+      "original_name": "11강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_11강_AI 기반 업무 자동화_교안.pdf",
+      "sha256": "693f2fc5a4309c7cecf4470bd90a0ad85208f17d62f0eac01aa42cb6887f1676",
+      "bytes": 2209897
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/12강_교안.pdf",
+      "original_name": "12강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_12강_바이브 코딩_교안.pdf",
+      "sha256": "691f659b58a8683ec6845c85cfe8ef9d0565e48d9754a9ef173665e57aba7bdf",
+      "bytes": 1476085
+    },
+    {
+      "course": "AI네이티브가되기위한기초소양",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/13강_교안.pdf",
+      "original_name": "13강_교안.pdf",
+      "destination": "semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_13강_AI 활용 윤리_교안.pdf",
+      "sha256": "4f0255dae054f31c3a9270b8a8c340fab5ab3b747a5bef911db85a89e906da0a",
+      "bytes": 2724835
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 01 강의록(흑백).pdf",
+      "original_name": "AI 리터러시 01 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_01강_강의록(흑백).pdf",
+      "sha256": "cedebee36a1993777d3c3819e99f176b590f940ba3726a632acdbfa5e5242a0e",
+      "bytes": 26058425
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 01 강의록.pdf",
+      "original_name": "AI 리터러시 01 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_01강_강의록.pdf",
+      "sha256": "4313cef4f20286476d3ab7e860e642ce80f4462faf40c6fd8586861debe47bce",
+      "bytes": 2909893
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 02 강의록(흑백).pdf",
+      "original_name": "AI 리터러시 02 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_02강_강의록(흑백).pdf",
+      "sha256": "9e09143104a4439e4bd72444a8a4e4eaac9afcd1c4c567a646597e406d8103e8",
+      "bytes": 25485141
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 02 강의록.pdf",
+      "original_name": "AI 리터러시 02 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_02강_강의록.pdf",
+      "sha256": "81a860d97536e323628ac3a72949aa801a5265faa753678386f8202f9380d60c",
+      "bytes": 3447516
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 03 강의록(흑백).pdf",
+      "original_name": "AI 리터러시 03 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_03강_강의록(흑백).pdf",
+      "sha256": "0a415e47342b5f1605f3f73a2b4d540ef80bd17d326734e6a8dea4bbda5a2b43",
+      "bytes": 21017484
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 03 강의록.pdf",
+      "original_name": "AI 리터러시 03 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_03강_강의록.pdf",
+      "sha256": "ba49c303bf0ee565a0626a6f2a531189881795ef7cc01a6de7c69bc823995d29",
+      "bytes": 2899261
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 04 강의록(흑백).pdf",
+      "original_name": "AI 리터러시 04 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_04강_강의록(흑백).pdf",
+      "sha256": "400b87c69589e1004d374fbe44f470fe295d18781ae0aec549f256378d9a8b73",
+      "bytes": 24926509
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/AI 리터러시 04 강의록.pdf",
+      "original_name": "AI 리터러시 04 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_04강_강의록.pdf",
+      "sha256": "471daaeb74b50fa72f6a9fb03f3ac0e7da48cc314713b437a23f42e0ab6a23f2",
+      "bytes": 3544849
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 05강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 05강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_05강_강의록(흑백).pdf",
+      "sha256": "b5c6ffcc6e4efecd0006ac54877d021a1f05ed42056f17912dad8c439513c0ed",
+      "bytes": 17874860
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 05강 강의록.pdf",
+      "original_name": "AI리터러시 05강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_05강_강의록.pdf",
+      "sha256": "181ec7c63cacda01c5d0530931be87ad41d8daa6c65aa9766f53db4bd47562a6",
+      "bytes": 3659447
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 06강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 06강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_06강_강의록(흑백).pdf",
+      "sha256": "ec3ea89f0a3c15caf23534a224929ef6406655764bb8a14220f56ed7dd5f5bde",
+      "bytes": 15696225
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 06강 강의록.pdf",
+      "original_name": "AI리터러시 06강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_06강_강의록.pdf",
+      "sha256": "9006b521ff1f54b7dcb833693575ade18470248e81cf31b968ca0be95e8f4028",
+      "bytes": 2855294
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 07강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 07강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_07강_강의록(흑백).pdf",
+      "sha256": "4064f7b8e6ca64cc5d01161c10bc458300310b2847a3b4a9b68b95f7631b23d0",
+      "bytes": 1911911
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 07강 강의록.pdf",
+      "original_name": "AI리터러시 07강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_07강_강의록.pdf",
+      "sha256": "a8fb6ce016c523c1f86bad18e68ce2cda551328c0926baf1e6698b1ddeae9cf5",
+      "bytes": 2816424
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 08강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 08강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_08강_강의록(흑백).pdf",
+      "sha256": "a638911e1467ecbf7d87bcc55e5529f339562d75bf5a06c1d4aa938d04482679",
+      "bytes": 5409547
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 08강 강의록.pdf",
+      "original_name": "AI리터러시 08강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_08강_강의록.pdf",
+      "sha256": "4e7cef3b4260f8a531bc9b56f213cd5d0568117c955694a281d569fded26914e",
+      "bytes": 2886800
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 09강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 09강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_09강_강의록(흑백).pdf",
+      "sha256": "e044bf9ebfb7a11e438dd5ad4d4c83ccb05d7aa05e43b600b33d868712c31ed4",
+      "bytes": 15868826
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 09강 강의록.pdf",
+      "original_name": "AI리터러시 09강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_09강_강의록.pdf",
+      "sha256": "4b8ac83ca43edfbfc18646814d01f82789f1bad5cc231b78875674a4d404d122",
+      "bytes": 2592659
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 10강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 10강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_10강_강의록(흑백).pdf",
+      "sha256": "0b4916f3bc10b2e6b7ee8bf018c2fe14beb1db04ac54b23540c7f2fd7582b84b",
+      "bytes": 15609254
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 10강 강의록.pdf",
+      "original_name": "AI리터러시 10강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_10강_강의록.pdf",
+      "sha256": "67e28dfacdfe78a7dda550303aca70204014c67348eae98199b481a94262cb64",
+      "bytes": 3075076
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 11강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 11강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_11강_강의록(흑백).pdf",
+      "sha256": "524de9426094f1e72983c8d93ba9b9fe918cbdc1bc6806486cf10d4c9c826a14",
+      "bytes": 15520150
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 11강 강의록.pdf",
+      "original_name": "AI리터러시 11강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_11강_강의록.pdf",
+      "sha256": "fbcc22a3fd44e0ad398df18e162a3c7a0316f600dad3154754f9904958f94afa",
+      "bytes": 3167807
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 12강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 12강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_12강_강의록(흑백).pdf",
+      "sha256": "275f1a9246d2ec409a3b78afc37d829f69d32839c1b8c69234b05ae240fd2e3b",
+      "bytes": 15819705
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 12강 강의록.pdf",
+      "original_name": "AI리터러시 12강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_12강_강의록.pdf",
+      "sha256": "0f9dfb94ffbcd83e8a5b936e0a9e20c240489985e00ff44b581f519a2b541064",
+      "bytes": 2713802
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 13강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 13강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_13강_강의록(흑백).pdf",
+      "sha256": "4e76899bc1630cd8398e01582b209b1facd89db890ff5aaaf1b0ecc71292ca04",
+      "bytes": 16628579
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 13강 강의록.pdf",
+      "original_name": "AI리터러시 13강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_13강_강의록.pdf",
+      "sha256": "c71090be4d439aabbf7114a0d1500d6088dd3343db42d9187aec96a20c1a714b",
+      "bytes": 2862870
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 14강 강의록(흑백).pdf",
+      "original_name": "AI리터러시 14강 강의록(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_14강_강의록(흑백).pdf",
+      "sha256": "f41b69440f159785d365664d59ad2cff7fe8e75878aac26099ba0db0aebb4682",
+      "bytes": 19703998
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 14강 강의록.pdf",
+      "original_name": "AI리터러시 14강 강의록.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_14강_강의록.pdf",
+      "sha256": "c6f1678ac2930f1596d042f4ba8c33b2e7abc05fca26c3ce5f98b5ff5e98eb16",
+      "bytes": 2437507
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 15강 강의록2(흑백).pdf",
+      "original_name": "AI리터러시 15강 강의록2(흑백).pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_15강_강의록2(흑백).pdf",
+      "sha256": "2ca99c1f3a3244f9f54709371fd9a841addf6ae08c6adea35f7b655dab42a47f",
+      "bytes": 13985273
+    },
+    {
+      "course": "AI리터러시",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/AI리터러시 15강 강의록2.pdf",
+      "original_name": "AI리터러시 15강 강의록2.pdf",
+      "destination": "semester-1/ai-literacy/materials/AI리터러시_15강_강의록2.pdf",
+      "sha256": "654924a2ab5671ff934b11a2a34c97ecb4b9b67e8c54b56a011e0bb7689c6052",
+      "bytes": 2404205
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/경영전략론 01강 강의록.pdf",
+      "original_name": "경영전략론 01강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_01강_강의록.pdf",
+      "sha256": "98192d272315f6fc312cd334f466831c1efa62696f3bcfeea22dcade03d67123",
+      "bytes": 885411
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/경영전략론 02강 강의록.pdf",
+      "original_name": "경영전략론 02강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_02강_강의록.pdf",
+      "sha256": "3e03051046f675cab5e0b6c26b11706958968c85f6c53b2897f17cd7d2fb83e3",
+      "bytes": 992560
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/경영전략론 03강 강의록.pdf",
+      "original_name": "경영전략론 03강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_03강_강의록.pdf",
+      "sha256": "3803b87e0e1eeb55eb765d2a488e99569757d29bde57dd0853a5ddff70a2e6ff",
+      "bytes": 1062172
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/경영전략론 04강 강의록.pdf",
+      "original_name": "경영전략론 04강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_04강_강의록.pdf",
+      "sha256": "120d4c89076590bd9c30c030f9b089e67bf0584576fc25b6c1690abaef273fe7",
+      "bytes": 962739
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/경영전략론 05강 강의록.pdf",
+      "original_name": "경영전략론 05강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_05강_강의록.pdf",
+      "sha256": "acb194e14f6998eb60d77313b6cb1a8800a764caa1d2c220a02c83c414ec6b80",
+      "bytes": 1019983
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/경영전략론 06강 강의록.pdf",
+      "original_name": "경영전략론 06강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_06강_강의록.pdf",
+      "sha256": "0c2872f969a920bf0155a303b7633083159cfc52ac7ebaa4a9b3530aeee4a323",
+      "bytes": 1087757
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/경영전략론 07강 강의록.pdf",
+      "original_name": "경영전략론 07강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_07강_강의록.pdf",
+      "sha256": "a6a57b94286a2472e33e18037dd9c306dfe4992087e8659ed0cb44d481a9e4f2",
+      "bytes": 987941
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/경영전략론 08강 강의록.pdf",
+      "original_name": "경영전략론 08강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_08강_강의록.pdf",
+      "sha256": "59d99b2cc42df89e6680099e96a1d0b009af8b1d738b34af8858eafe3127a8c1",
+      "bytes": 1040918
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/경영전략론 09강 강의록.pdf",
+      "original_name": "경영전략론 09강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_09강_강의록.pdf",
+      "sha256": "30c7cb0f5b3835a454f6385671a35012c5748a12a3a00803ca18e427da62ee0c",
+      "bytes": 1237519
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/경영전략론 10강 강의록.pdf",
+      "original_name": "경영전략론 10강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_10강_강의록.pdf",
+      "sha256": "2a4c4b092edf33a0592caf196680badbffbd3e54a25c3ebb5bf15ce64aaabec1",
+      "bytes": 916169
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/경영전략론 11강 강의록.pdf",
+      "original_name": "경영전략론 11강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_11강_강의록.pdf",
+      "sha256": "c84efe701fddfda8dc43de10a6a5f62f7b99d9cb2db2b4923f5bb01501a47ce0",
+      "bytes": 1073990
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/경영전략론 12강 강의록.pdf",
+      "original_name": "경영전략론 12강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_12강_강의록.pdf",
+      "sha256": "bce30a19b130b4f1063a0deaf93067a2dc2c51b7f5215f7a4e1a3f9b650f041f",
+      "bytes": 1080400
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/경영전략론 13강 강의록.pdf",
+      "original_name": "경영전략론 13강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_13강_강의록.pdf",
+      "sha256": "a98e1dfe9cfdc8397275c6ad0337e537b0913c4e16e5bfc1f12f420ce077f666",
+      "bytes": 979951
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/경영전략론 14강 강의록.pdf",
+      "original_name": "경영전략론 14강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_14강_강의록.pdf",
+      "sha256": "18f440c718a19de0215b120a18e651a6b8683517bf0c7d28d2c87dae31f6a3a6",
+      "bytes": 884265
+    },
+    {
+      "course": "경영전략론",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/경영전략론 15강 강의록.pdf",
+      "original_name": "경영전략론 15강 강의록.pdf",
+      "destination": "semester-1/business-strategy/materials/경영전략론_15강_강의록.pdf",
+      "sha256": "8c6cb7947422343bc37b248652f5156113c67484997a7ed372ce9ad9c9101d3b",
+      "bytes": 967838
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/딥러닝01강_강의록(컬러).pdf",
+      "original_name": "딥러닝01강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_01강_강의록(컬러).pdf",
+      "sha256": "e4ee2518090bfa86b41931ac58d612e49a4c432f41a22e767fca309f8638c88c",
+      "bytes": 4754572
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/딥러닝01강_강의록(흑백).pdf",
+      "original_name": "딥러닝01강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_01강_강의록(흑백).pdf",
+      "sha256": "353147fe58339ae18e6b9dc48045b1e893da37deefa06959ae7ac89209d6b995",
+      "bytes": 5843619
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/딥러닝02강_강의록(컬러).pdf",
+      "original_name": "딥러닝02강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_02강_강의록(컬러).pdf",
+      "sha256": "9c4848f0c18d5af4399a50359ff4918ba496671e87388787d835e4f96e42daae",
+      "bytes": 3598244
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/딥러닝02강_강의록(흑백).pdf",
+      "original_name": "딥러닝02강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_02강_강의록(흑백).pdf",
+      "sha256": "5eb0d6ea22a44437d929073d3ce75c33b822579e9a1415618e68e5ac546e62ad",
+      "bytes": 3959636
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/딥러닝03강_강의록(컬러).pdf",
+      "original_name": "딥러닝03강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_03강_강의록(컬러).pdf",
+      "sha256": "16225032934149953fe0d6d55a37b8c3e03b6135f345b865e82688c9ed141ecf",
+      "bytes": 3514144
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/딥러닝03강_강의록(흑백).pdf",
+      "original_name": "딥러닝03강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_03강_강의록(흑백).pdf",
+      "sha256": "7956d9aa3e3e974fa46a0b91513c35195efb6ab18c3fd804e9fb3844de1c0bcf",
+      "bytes": 3490669
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/딥러닝04강_강의록(컬러).pdf",
+      "original_name": "딥러닝04강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_04강_강의록(컬러).pdf",
+      "sha256": "de5ca7484885c43c9eedff5632efc143437ea77d7a35cab94ab6f500b1d315d7",
+      "bytes": 4082384
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/딥러닝04강_강의록(흑백).pdf",
+      "original_name": "딥러닝04강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_04강_강의록(흑백).pdf",
+      "sha256": "b92329735870d38938078f516560e8e80217c1ddb434363bc1a2f86bb21f84ea",
+      "bytes": 4456335
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/딥러닝05강_강의록(컬러).pdf",
+      "original_name": "딥러닝05강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_05강_강의록(컬러).pdf",
+      "sha256": "07ea17862f3e39580d5e116394918b097f2fdaa1516c891e91d90f9d3fefc78a",
+      "bytes": 4108806
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/딥러닝05강_강의록(흑백).pdf",
+      "original_name": "딥러닝05강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_05강_강의록(흑백).pdf",
+      "sha256": "a16acb0568903d5e98af3af7c566019175025b459db6492c1eac08f56635a0a7",
+      "bytes": 4209550
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/딥러닝06강_강의록(컬러).pdf",
+      "original_name": "딥러닝06강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_06강_강의록(컬러).pdf",
+      "sha256": "44bf57530f486952a37abaee8ee8c8bcdcc6eb8939580905e45f9b12ab6e63fd",
+      "bytes": 4396231
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/딥러닝06강_강의록(흑백).pdf",
+      "original_name": "딥러닝06강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_06강_강의록(흑백).pdf",
+      "sha256": "83ce30e1dfe5e32d4ab2d4f7ece6f1d29060f192a6906d5a109cfa475b50ec90",
+      "bytes": 5458097
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/딥러닝07강_강의록(컬러).pdf",
+      "original_name": "딥러닝07강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_07강_강의록(컬러).pdf",
+      "sha256": "5ec59fa5e04caf0b3f606d0df90070793cb3795dd437ce0c33df76c8c3c7b068",
+      "bytes": 7493378
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/딥러닝07강_강의록(흑백).pdf",
+      "original_name": "딥러닝07강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_07강_강의록(흑백).pdf",
+      "sha256": "3c6a0b5ed0e39fa8b2f45ff8af5077436d3394e3f528ec1e5db3714a0ad3159c",
+      "bytes": 8092141
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/딥러닝08강_강의록(컬러).pdf",
+      "original_name": "딥러닝08강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_08강_강의록(컬러).pdf",
+      "sha256": "c89238e1deac5eb344ac8558b3ce836f1bb2adc6fb79625fe3652bd72daf7323",
+      "bytes": 4595369
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/딥러닝08강_강의록(흑백).pdf",
+      "original_name": "딥러닝08강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_08강_강의록(흑백).pdf",
+      "sha256": "37377167c3d6c6c538b5606359a45ca9a05c87217823b3a06b74e00696188b94",
+      "bytes": 5601753
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/딥러닝09강_강의록(컬러).pdf",
+      "original_name": "딥러닝09강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_09강_강의록(컬러).pdf",
+      "sha256": "38b8743081e71f1346a5db2cbf406731f8d4aa3f2b4a673893100b6342afd5a9",
+      "bytes": 3391239
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/딥러닝09강_강의록(흑백).pdf",
+      "original_name": "딥러닝09강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_09강_강의록(흑백).pdf",
+      "sha256": "5e1d58b0b922131bcb7e331d3fc2de494057550ac1241283851daf8514d7e7c8",
+      "bytes": 5137614
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/딥러닝10강_강의록(컬러).pdf",
+      "original_name": "딥러닝10강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_10강_강의록(컬러).pdf",
+      "sha256": "723e5039e118a8be0c9c0af1f77d52bb96b84ef8e6e4b0ea5860da7ad1c0e08a",
+      "bytes": 4242503
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/딥러닝10강_강의록(흑백).pdf",
+      "original_name": "딥러닝10강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_10강_강의록(흑백).pdf",
+      "sha256": "8fa358da76b81e3e002797ce58532466f71695f8495c0f1198c046652e492b9b",
+      "bytes": 4786147
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/딥러닝11강_강의록(컬러).pdf",
+      "original_name": "딥러닝11강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_11강_강의록(컬러).pdf",
+      "sha256": "b799a4b61a290528b93995c141c68b2af65c87afbc2eeb2493087119ce8ff112",
+      "bytes": 2115619
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/딥러닝11강_강의록(흑백).pdf",
+      "original_name": "딥러닝11강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_11강_강의록(흑백).pdf",
+      "sha256": "6348a327828fd34a883fb1a783c9cb1bafbb72835d01d05c50dea3123d12ad33",
+      "bytes": 2194826
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/딥러닝12강_강의록(컬러).pdf",
+      "original_name": "딥러닝12강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_12강_강의록(컬러).pdf",
+      "sha256": "539e3a8e181067ceaa5aa9f0bc41a4bc395ab54649a0b9a44b79716d41a11f30",
+      "bytes": 2594172
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/딥러닝12강_강의록(흑백).pdf",
+      "original_name": "딥러닝12강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_12강_강의록(흑백).pdf",
+      "sha256": "0601cf48f249a7c60e3fd65bb4fdfffa3c18150d86aabc7163541c1553a21073",
+      "bytes": 2485412
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/딥러닝13강_강의록(컬러).pdf",
+      "original_name": "딥러닝13강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_13강_강의록(컬러).pdf",
+      "sha256": "0e8e092ebebd4c63d3c515381e8449b02db5f86951b36df7da9d6e9c5d2698ad",
+      "bytes": 4267287
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/딥러닝13강_강의록(흑백).pdf",
+      "original_name": "딥러닝13강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_13강_강의록(흑백).pdf",
+      "sha256": "357b019e04779013c82099a31b6cc61164cf9de3ff85b9c2213f756aa6df1c0b",
+      "bytes": 5038647
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/딥러닝14강_강의록(컬러).pdf",
+      "original_name": "딥러닝14강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_14강_강의록(컬러).pdf",
+      "sha256": "3db3de022e626159363c5c947ac48273e8e7343d3536378a409cb3d43529614b",
+      "bytes": 1882493
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/딥러닝14강_강의록(흑백).pdf",
+      "original_name": "딥러닝14강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_14강_강의록(흑백).pdf",
+      "sha256": "7af01a1dfd47a2497e95af470724dc99607d26d89a377ffe4b5050500d194b44",
+      "bytes": 2173535
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/딥러닝15강_강의록(컬러).pdf",
+      "original_name": "딥러닝15강_강의록(컬러).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_15강_강의록(컬러).pdf",
+      "sha256": "ce7c19419859b808666340d0914b8868fa099d1e9e524146bc8cc6dcb99e8016",
+      "bytes": 5146811
+    },
+    {
+      "course": "딥러닝",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/딥러닝15강_강의록(흑백).pdf",
+      "original_name": "딥러닝15강_강의록(흑백).pdf",
+      "destination": "semester-1/deep-learning/materials/딥러닝_15강_강의록(흑백).pdf",
+      "sha256": "357c7f6abd908be93c155672509a9501611d07b4dfabaa7e3e03355392462267",
+      "bytes": 5829783
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/빅데이터_1강_빅데이터의 개요1.pdf",
+      "original_name": "빅데이터_1강_빅데이터의 개요1.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_01강_빅데이터의 개요1.pdf",
+      "sha256": "42703a1d29bb27a47c482bad32348efefafb35dd5c33ea0e2f2b2bc990fcd8ac",
+      "bytes": 3475902
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/빅데이터_2강_빅데이터의 개요2.pdf",
+      "original_name": "빅데이터_2강_빅데이터의 개요2.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_02강_빅데이터의 개요2.pdf",
+      "sha256": "d048b9747a02ee1c5e3cae8d9c949ea01fc89887f61dbb604004edffc47f24bc",
+      "bytes": 2279952
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/빅데이터_3강_빅데이터의 수집과 활용1.pdf",
+      "original_name": "빅데이터_3강_빅데이터의 수집과 활용1.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_03강_빅데이터의 수집과 활용1.pdf",
+      "sha256": "60fa045991d7a68a258d0255df767ef16abfe1d9da9be706c962218dc1a6e7cb",
+      "bytes": 4952200
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/빅데이터_4강_빅데이터의 수집과 활용2.pdf",
+      "original_name": "빅데이터_4강_빅데이터의 수집과 활용2.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_04강_빅데이터의 수집과 활용2.pdf",
+      "sha256": "619f0f0fdadfce2061b3b5b642ddd78f6abdd0f51da7133a9aa74c3b95c253b2",
+      "bytes": 3523243
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/빅데이터_5강_텍스트 빅데이터.pdf",
+      "original_name": "빅데이터_5강_텍스트 빅데이터.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_05강_텍스트 빅데이터.pdf",
+      "sha256": "efab307ddb2347063b29bd75c0b6c402d32cef75f5852ad3af000e9395310ec1",
+      "bytes": 4050064
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/빅데이터_6강 데이터 시각화.pdf",
+      "original_name": "빅데이터_6강 데이터 시각화.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_06강_데이터 시각화.pdf",
+      "sha256": "331047a80fd4f1a8047155301c7983a3fb3d20105491488c46f98e164635f067",
+      "bytes": 3476119
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/빅데이터_7강 추천시스템.pdf",
+      "original_name": "빅데이터_7강 추천시스템.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_07강_추천시스템.pdf",
+      "sha256": "3dede894b4cfd340953d0b1b0aa23d659704accf01a5f7ec11dadc0702481fcb",
+      "bytes": 3237033
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/빅데이터_8강 기계학습.pdf",
+      "original_name": "빅데이터_8강 기계학습.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_08강_기계학습.pdf",
+      "sha256": "1c8e19b58922f424ae345b5777477b9735c3ab176630050344887e5baea7ffc7",
+      "bytes": 3917297
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/빅데이터_9강_빅데이터 의사결정1.pdf",
+      "original_name": "빅데이터_9강_빅데이터 의사결정1.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_09강_빅데이터 의사결정1.pdf",
+      "sha256": "4bd2c2baaeea6df76ecd44b13e7301929176b71a2255e825d7edc0af5aa3447f",
+      "bytes": 3710825
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/빅데이터_10강_빅데이터 의사결정2.pdf",
+      "original_name": "빅데이터_10강_빅데이터 의사결정2.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_10강_빅데이터 의사결정2.pdf",
+      "sha256": "0e87f8df47343c3158ac617ead3505acc6d5022956f9d67d9de87a649c445db5",
+      "bytes": 4015685
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/빅데이터_11강_기업 경영1.pdf",
+      "original_name": "빅데이터_11강_기업 경영1.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_11강_기업 경영1.pdf",
+      "sha256": "a2aa5884d59f659d32edbb8dc4b63e8de757b994dfc1ad42f158b52503278943",
+      "bytes": 3791335
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/빅데이터_12강_기업 경영2.pdf",
+      "original_name": "빅데이터_12강_기업 경영2.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_12강_기업 경영2.pdf",
+      "sha256": "c62cc18ab4a5a22bd42114ede26aacfe1c7e2e084c32458f20b11269c20ac6d8",
+      "bytes": 4092323
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/빅데이터_13강 빅데이터기술1.pdf",
+      "original_name": "빅데이터_13강 빅데이터기술1.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_13강_빅데이터기술1.pdf",
+      "sha256": "a08116c58cc6da1637c30afe18a159416908f88a6c15823c476ccf1654b41e35",
+      "bytes": 3523738
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/빅데이터_14강 빅데이터기술2.pdf",
+      "original_name": "빅데이터_14강 빅데이터기술2.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_14강_빅데이터기술2.pdf",
+      "sha256": "7c589d379dbd9ec40cd8d717c939b261cccd3a5171b99d7895ab4024752194ea",
+      "bytes": 3649959
+    },
+    {
+      "course": "빅데이터의이해와활용",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/빅데이터_15강_개인정보와 프라이버시 보호.pdf",
+      "original_name": "빅데이터_15강_개인정보와 프라이버시 보호.pdf",
+      "destination": "semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_15강_개인정보와 프라이버시 보호.pdf",
+      "sha256": "f3cc97ab410153f4d4fc110412de33cc7426fb2d59fad306c0fb9de763c4de04",
+      "bytes": 3456271
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 1강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 1강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_01강_강의록(컬러).pdf",
+      "sha256": "b383dd6573d5eb99e310db959e9fbd374b749be9195f23400000442751787040",
+      "bytes": 814674
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 1강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 1강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_01강_강의록(흑백).pdf",
+      "sha256": "60cc0f1a3c3a183107992c3b435b766b3dbbf5ef80a06e468b740d913e9c43e1",
+      "bytes": 597558
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 2강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 2강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_02강_강의록(컬러).pdf",
+      "sha256": "62127bc7b763a6606fc81514005f6165cab9f04b182edf9cde883e4ef3b7b093",
+      "bytes": 1224495
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 2강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 2강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_02강_강의록(흑백).pdf",
+      "sha256": "ed51c41a1385d4a91ac56cf516f7cca151e95dbc34165e3d375357f69047000f",
+      "bytes": 947280
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 3강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 3강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_03강_강의록(컬러).pdf",
+      "sha256": "df8910f168967cf29549f83beb4a6c71c25a051b22a35fd6952b31edab1830ec",
+      "bytes": 2070634
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 3강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 3강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_03강_강의록(흑백).pdf",
+      "sha256": "f49220a3a7e7905d897952952fb0c547c0b1915851674b16bb5968efbe94e6a8",
+      "bytes": 1253228
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 4강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 4강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_04강_강의록(컬러).pdf",
+      "sha256": "e609580dba7c2afb75f8fdbd06649636d2d963aff5861b0eff367f0a335cbdfd",
+      "bytes": 1567018
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 4강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 4강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_04강_강의록(흑백).pdf",
+      "sha256": "0d7863e00b98573c63e9a151e069a156bfe6f9ba453796940ed49922dd1da426",
+      "bytes": 1055394
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 5강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 5강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_05강_강의록(컬러).pdf",
+      "sha256": "bd112d32fb7ea609e6c92a3a45b1a033be22c71df4b13fc61cf3cb29cfc072c3",
+      "bytes": 962228
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 5강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 5강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_05강_강의록(흑백).pdf",
+      "sha256": "296d10a7f1e3738a4c67428c043b59d54b5affd0d67723ec6faee7bfe29e568c",
+      "bytes": 844241
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 6강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 6강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_06강_강의록(컬러).pdf",
+      "sha256": "aae7df68ada654641a4f64b5ee5a4573cf99821e303c2629bc09bf3fcc3392dc",
+      "bytes": 955982
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 6강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 6강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_06강_강의록(흑백).pdf",
+      "sha256": "e1dde1dd250919fc895ae8961c3eb139885d20f962e4732f9f84fa3fb7e83ebb",
+      "bytes": 751671
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 7강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 7강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_07강_강의록(컬러).pdf",
+      "sha256": "2fc82d2bf492f1d916d2731b1ad1d8542d6b1f3f90230e92b23020e60a503a87",
+      "bytes": 1037823
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 7강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 7강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_07강_강의록(흑백).pdf",
+      "sha256": "644ed03b663c0035110490bc43423e24b9c1ee1bbaa0b33fef8a1cde2610ad04",
+      "bytes": 1075915
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 8강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 8강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_08강_강의록(컬러).pdf",
+      "sha256": "419e2d00ed8b2f056a1abcdf1e33de8089d8d3084388ab8d7ed79b5e8d6d4490",
+      "bytes": 696286
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 8강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 8강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_08강_강의록(흑백).pdf",
+      "sha256": "8d4f92435fd858819a8dd358af4854e1a8bd3cd06ef5f5ebef24c322e181e55f",
+      "bytes": 748815
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 9강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 9강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_09강_강의록(컬러).pdf",
+      "sha256": "a816fe2f3f78ceb2e82f0e88ea7b8da56d51882a39e0ffb9c410f434e9cfa0b4",
+      "bytes": 982773
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 9강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 9강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_09강_강의록(흑백).pdf",
+      "sha256": "61eefb25a8182faf1f33a464d7fba7bac29feae40dc944fe68746d08718304f3",
+      "bytes": 1086693
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 10강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 10강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_10강_강의록(컬러).pdf",
+      "sha256": "3a8cdd171bfafd24f7c68de3c034771a2508de0874c88cde2d2a659045c854fb",
+      "bytes": 573222
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 10강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 10강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_10강_강의록(흑백).pdf",
+      "sha256": "44ce835bcfd0fed6b4c76141ba6fdd14aed8b1e1b9b8263a30dd7233d075a513",
+      "bytes": 599925
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 11강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 11강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_11강_강의록(컬러).pdf",
+      "sha256": "0ee81e84b005a9522edf1a96b3a0c17af2603cb6f697c2928766f8bf30f35bf1",
+      "bytes": 700312
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 11강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 11강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_11강_강의록(흑백).pdf",
+      "sha256": "342226257af063b42ab58e900f16ad24408f0c1af5c76c1d4881a93af0de61c4",
+      "bytes": 694508
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 12강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 12강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_12강_강의록(컬러).pdf",
+      "sha256": "ab88d879156146141b2e0567db6955305287897ed127abd598fe68c7f8b95ddc",
+      "bytes": 709430
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 12강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 12강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_12강_강의록(흑백).pdf",
+      "sha256": "93f3f202fc98bb71423acaac2c3831d3b732c5f77a57ad7523437b85113cc65e",
+      "bytes": 546946
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 13강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 13강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_13강_강의록(컬러).pdf",
+      "sha256": "3ce9ed7a414f0748e7e11d071686c1acd79ba5dec45a2f3f8dea481d9c451366",
+      "bytes": 894108
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 13강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 13강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_13강_강의록(흑백).pdf",
+      "sha256": "fd7bdc7faefa70033abdeeaa942089374d00fe8de7b45d23f634f4c91b15a560",
+      "bytes": 1116625
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 14강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 14강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_14강_강의록(컬러).pdf",
+      "sha256": "83cd26e14e3d70a7c1521543c4fb8725c2e64ef41dc96e2b11847fd0cb1c367d",
+      "bytes": 981113
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 14,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 14강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 14강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_14강_강의록(흑백).pdf",
+      "sha256": "8b945e3a71c26a4dbe05340d6743ec1e63f65c8a486181aab6202f8a7fc5969e",
+      "bytes": 766025
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 15강 강의록(컬러).pdf",
+      "original_name": "컴파일러구성 15강 강의록(컬러).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_15강_강의록(컬러).pdf",
+      "sha256": "cf849c7e2c3fa61d12e6e3295b4c9beb635040d6d0393bd4638ca66e5b8b240b",
+      "bytes": 1331432
+    },
+    {
+      "course": "컴파일러구성",
+      "lecture": 15,
+      "source": "/Users/jngmnj/Downloads/컴파일러구성 15강 강의록(흑백).pdf",
+      "original_name": "컴파일러구성 15강 강의록(흑백).pdf",
+      "destination": "semester-1/compiler-construction/materials/컴파일러구성_15강_강의록(흑백).pdf",
+      "sha256": "d6b993daac328e0860063db65a77b2852a1e9b7560471f4aca778d9fae216b43",
+      "bytes": 752129
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 1,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 1강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 1강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_01강_강의록.pdf",
+      "sha256": "914558c6cc295158f978478335be9cac436c073ff66a8eae7a35e33ef97ce34c",
+      "bytes": 3248862
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 2,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 2강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 2강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_02강_강의록.pdf",
+      "sha256": "a98a4f0bf15af7dc2cdfea4f98b221c43d803e6d05b1fa2722eff678ef4ab098",
+      "bytes": 2186535
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 3,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 3강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 3강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_03강_강의록.pdf",
+      "sha256": "f8e90751aed7519bbe0bb8303e0fa11a8131dbabb083e58d7f62b5035a074ab0",
+      "bytes": 947642
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 4,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 4강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 4강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_04강_강의록.pdf",
+      "sha256": "5f2b798a9bf2e20d0483f9109c0b815367c27d341f7c6516b0b58995c7d530d7",
+      "bytes": 1236451
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 5,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 5강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 5강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_05강_강의록.pdf",
+      "sha256": "d0fd408c70da85ebb5d497dd5288aafaecab97307f23fd6ee023499c5640614c",
+      "bytes": 2267389
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 6,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 6강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 6강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_06강_강의록.pdf",
+      "sha256": "2d45ba3f7966e74fce1eff3de6c0abfff8f525f564da52bff4512576f6376cce",
+      "bytes": 4359115
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 7,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 7강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 7강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_07강_강의록.pdf",
+      "sha256": "da594ebc02f4340c9a6f67b02cbf95f25e2a14977dc8a66be3656a855618f53d",
+      "bytes": 2443641
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 8,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 8강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 8강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_08강_강의록.pdf",
+      "sha256": "764aef7089ff042d9eddc6524a7c40926f1cd685e7bbb910599c6a020e0079ab",
+      "bytes": 1086511
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 9,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 9강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 9강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_09강_강의록.pdf",
+      "sha256": "bf116277d80b372310309aa2672b4f6051458a4303faaedc6030128cba03d3ec",
+      "bytes": 878239
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 10,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 10강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 10강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_10강_강의록.pdf",
+      "sha256": "3b0870a78d86071014a60a654175b6969b7759338ccc231d2385052ead0ecd2b",
+      "bytes": 863124
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 11,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 11강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 11강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_11강_강의록.pdf",
+      "sha256": "9f8cff7961002bf33a7beecba3d5bccdd2f76477796ae53c844912147fbf6649",
+      "bytes": 962693
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 12,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 12강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 12강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_12강_강의록.pdf",
+      "sha256": "3e8d14b813174f7422be9c452007bf7a4f40ab58e9bf580630916c7eb730e221",
+      "bytes": 2157775
+    },
+    {
+      "course": "클라우드컴퓨팅",
+      "lecture": 13,
+      "source": "/Users/jngmnj/Downloads/클라우드컴퓨팅 13강 강의록.pdf",
+      "original_name": "클라우드컴퓨팅 13강 강의록.pdf",
+      "destination": "semester-1/cloud-computing/materials/클라우드컴퓨팅_13강_강의록.pdf",
+      "sha256": "98a8393377f05f2097a0df050bcf34e230d9c80b1d82d7727fe55c92e78791dc",
+      "bytes": 1122547
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "question_count": 202,
+  "lecture_count": 101,
+  "notes": [
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-01.md",
+      "pages": 21,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_01강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-02.md",
+      "pages": 28,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_02강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-03.md",
+      "pages": 19,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_03강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-04.md",
+      "pages": 17,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_04강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-05.md",
+      "pages": 14,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_05강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-06.md",
+      "pages": 25,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_06강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-07.md",
+      "pages": 22,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_07강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-08.md",
+      "pages": 17,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_08강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-09.md",
+      "pages": 20,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_09강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-10.md",
+      "pages": 19,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_10강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-11.md",
+      "pages": 19,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_11강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-12.md",
+      "pages": 22,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_12강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/cloud-computing/lecture-13.md",
+      "pages": 20,
+      "ocr": false,
+      "pdf": "year-4/semester-1/cloud-computing/materials/클라우드컴퓨팅_13강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/compiler-construction/lecture-11.md",
+      "pages": 67,
+      "ocr": false,
+      "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_11강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/compiler-construction/lecture-12.md",
+      "pages": 61,
+      "ocr": false,
+      "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_12강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/compiler-construction/lecture-13.md",
+      "pages": 56,
+      "ocr": false,
+      "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_13강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/compiler-construction/lecture-14.md",
+      "pages": 65,
+      "ocr": false,
+      "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_14강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/compiler-construction/lecture-15.md",
+      "pages": 99,
+      "ocr": false,
+      "pdf": "year-4/semester-1/compiler-construction/materials/컴파일러구성_15강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-01.md",
+      "pages": 44,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_01강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-02.md",
+      "pages": 61,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_02강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-03.md",
+      "pages": 51,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_03강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-04.md",
+      "pages": 40,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_04강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-05.md",
+      "pages": 52,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_05강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-06.md",
+      "pages": 40,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_06강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-07.md",
+      "pages": 32,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_07강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-08.md",
+      "pages": 38,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_08강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-09.md",
+      "pages": 41,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_09강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-10.md",
+      "pages": 39,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_10강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-11.md",
+      "pages": 33,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_11강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-12.md",
+      "pages": 36,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_12강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-13.md",
+      "pages": 33,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_13강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-14.md",
+      "pages": 38,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_14강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/deep-learning/lecture-15.md",
+      "pages": 42,
+      "ocr": true,
+      "pdf": "year-4/semester-1/deep-learning/materials/딥러닝_15강_강의록(컬러).pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-01.md",
+      "pages": 42,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_01강_빅데이터의 개요1.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-02.md",
+      "pages": 25,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_02강_빅데이터의 개요2.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-03.md",
+      "pages": 46,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_03강_빅데이터의 수집과 활용1.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-04.md",
+      "pages": 36,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_04강_빅데이터의 수집과 활용2.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-05.md",
+      "pages": 40,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_05강_텍스트 빅데이터.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-06.md",
+      "pages": 39,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_06강_데이터 시각화.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-07.md",
+      "pages": 47,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_07강_추천시스템.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-08.md",
+      "pages": 57,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_08강_기계학습.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-09.md",
+      "pages": 30,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_09강_빅데이터 의사결정1.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-10.md",
+      "pages": 28,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_10강_빅데이터 의사결정2.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-11.md",
+      "pages": 32,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_11강_기업 경영1.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-12.md",
+      "pages": 37,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_12강_기업 경영2.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-13.md",
+      "pages": 38,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_13강_빅데이터기술1.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-14.md",
+      "pages": 38,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_14강_빅데이터기술2.pdf"
+    },
+    {
+      "path": "year-4/semester-1/big-data-understanding-and-application/lecture-15.md",
+      "pages": 52,
+      "ocr": true,
+      "pdf": "year-4/semester-1/big-data-understanding-and-application/materials/빅데이터의이해와활용_15강_개인정보와 프라이버시 보호.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-09.md",
+      "pages": 33,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_09강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-10.md",
+      "pages": 35,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_10강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-11.md",
+      "pages": 35,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_11강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-12.md",
+      "pages": 33,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_12강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-13.md",
+      "pages": 35,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_13강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-14.md",
+      "pages": 35,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_14강_강의록.pdf"
+    },
+    {
+      "path": "year-4/semester-1/ai-literacy/lecture-15.md",
+      "pages": 36,
+      "ocr": true,
+      "pdf": "year-4/semester-1/ai-literacy/materials/AI리터러시_15강_강의록2.pdf"
+    },
+    {
+      "path": "year-4/semester-1/fundamentals-for-ai-native/lecture-02.md",
+      "pages": 46,
+      "ocr": true,
+      "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_02강_AI 기본 개요_교안.pdf"
+    },
+    {
+      "path": "year-4/semester-1/fundamentals-for-ai-native/lecture-03.md",
+      "pages": 40,
+      "ocr": true,
+      "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_03강_생성형 AI 모델 이해_교안.pdf"
+    },
+    {
+      "path": "year-4/semester-1/fundamentals-for-ai-native/lecture-04.md",
+      "pages": 40,
+      "ocr": true,
+      "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_04강_AI Agent 및 활용 사례_교안.pdf"
+    },
+    {
+      "path": "year-4/semester-1/fundamentals-for-ai-native/lecture-11.md",
+      "pages": 31,
+      "ocr": true,
+      "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_11강_AI 기반 업무 자동화_교안.pdf"
+    },
+    {
+      "path": "year-4/semester-1/fundamentals-for-ai-native/lecture-12.md",
+      "pages": 21,
+      "ocr": true,
+      "pdf": "year-4/semester-1/fundamentals-for-ai-native/materials/AI네이티브가되기위한기초소양_12강_바이브 코딩_교안.pdf"
+    }
+  ],
+  "unfilled": [
+    "cloud-computing/lecture-14.md",
+    "cloud-computing/lecture-15.md",
+    "fundamentals-for-ai-native/lecture-14.md",
+    "fundamentals-for-ai-native/lecture-15.md"
+  ],
+  "validation": {
+    "existing_nonempty_files_unchanged": 77,
+    "original_pdfs_hash_verified": 146,
+    "page_images_and_transcripts": 2238,
+    "all_local_links_exist": true,
+    "materials_ignored_by_git": true,
+    "browser_preview": "로컬 HTTP 접속 시간 초과 및 file URL 정책 제한으로 화면 검증 미완료"
+  }
+}
